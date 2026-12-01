@@ -73,11 +73,11 @@ reflète l'importance à l'examen, pas le temps passé en séance.
 | Ch1 Le projet fil rouge | ● | Paradigmes, régression contre classification, les deux questions du fil rouge |
 | Ch2 Reproductibilité | ● | Reproductibilité, où vivent les données et pourquoi |
 | Ch3 Exploration et nettoyage | ●● | Diagnostic de qualité, manquants, aberrantes, et surtout **le raisonnement** derrière chaque traitement |
-| **Ch4 Fondements et validation** | ●●●● | Baseline, sous- et surapprentissage, compromis biais-variance, découpage, validation croisée et ses variantes, test ouvert une seule fois, **fuites de données** |
-| **Ch5 Évaluation** | ●●●● | **Le chapitre le plus important.** MAE, RMSE, R², résidus ; accuracy et déséquilibre des classes, matrice de confusion, précision, rappel, F-score, seuil de décision, courbe ROC et AUC, choix de la métrique |
+| **Ch4 Fondements et validation** | ●●●● | Baseline, sous- et surapprentissage, **compromis biais-variance**, découpage en entraînement et validation, lecture des deux erreurs, validation croisée et ses variantes (K blocs, leave-one-out, temporelle). Vus dans les slides seulement : le jeu de test ouvert une seule fois et les fuites de données |
+| **Ch5 Évaluation** | ●●●● | **Le chapitre le plus important.** MAE, RMSE, R², résidus ; accuracy et déséquilibre des classes, matrice de confusion et erreurs de type 1 et 2, recall, taux de faux positifs, précision, F-score, seuil de décision, courbe ROC et AUC, courbe précision-recall, choix de la métrique |
 | Ch6 Linéaires et arbres | ●● | Quand utiliser quoi, régularisation, interprétation des coefficients |
 | Ch7 Transformation | ●● | Encodage, mise à l'échelle, pipelines, pourquoi le pipeline évite une fuite |
-| Ch8 Hyperparamètres et déséquilibre | ●● | Recherche sur grille ou aléatoire, pourquoi ne pas régler sur le test, stratégies face au déséquilibre des classes |
+| Ch8 Hyperparamètres et déséquilibre | ●● | Recherche sur grille ou aléatoire, pourquoi on règle en validation croisée, stratégies face au déséquilibre des classes |
 | Ch9 Ensemble learning | ●● | Bagging contre boosting, ce que chacun corrige |
 | Ch10 Clustering | ●● | Choix du nombre de clusters, évaluation d'une segmentation, K-Means contre DBSCAN |
 | Ch11 Réduction de dimension | ●● | À quoi sert la PCA, comment interpréter des composantes |

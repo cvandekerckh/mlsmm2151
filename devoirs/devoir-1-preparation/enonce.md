@@ -107,8 +107,8 @@ qui en résulte : des transactions propres, sur 2011. Accompagnez-la :
 - de **deux graphiques** au moins, titrés, axes nommés, chacun suivi d'une
   phrase de lecture.
 
-Ce que vous livrez est le point de départ du devoir 2 : une erreur ici se
-paie plus tard. C'est pourquoi chaque décision doit être écrite.
+Une table préparée sert de point de départ à tout ce qui suit : une erreur
+ici se paie plus tard. C'est pourquoi chaque décision doit être écrite.
 
 ### 5. Conclure
 

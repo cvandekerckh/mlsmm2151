@@ -6,19 +6,17 @@ en session.
 | Devoir | Matière | Publié | Dû | Poids |
 |---|---|---|---|---|
 | [D1 Exploration et nettoyage](devoir-1-preparation/) | Chapitres 2 et 3 | 27/11 | **dimanche 13 décembre, 23h59** | 15 % |
-| [D2 Modélisation supervisée](devoir-2-supervise/) | Chapitres 4 à 9 | 01/12 | **lundi 4 janvier, 23h59** | 25 % |
+| [D2 Modélisation supervisée](devoir-2-supervise/) | Chapitres 4 à 8 | 01/12 | **lundi 4 janvier, 23h59** | 25 % |
 | [D3 Apprentissage non supervisé](devoir-3-non-supervise/) | Chapitres 10 et 11 | 18/12 | **dimanche 10 janvier, 23h59** | 10 % |
 
-Les pondérations suivent l'ampleur : D2 couvre six chapitres, D3 en couvre deux.
+Les pondérations suivent l'ampleur : D2 couvre cinq chapitres, D3 en couvre deux.
 
 > **À propos du D2 et du calendrier.** Les chapitres 4 et 5 sont vus le
-> 1er décembre, les chapitres 6 à 9 le 15 décembre, et le D2 est dû le
-> 4 janvier. Dès le 1er décembre, avec un modèle simple, vous pouvez cadrer,
-> découper, poser la baseline, valider, évaluer et choisir un seuil ; le
-> pipeline de prétraitement, la comparaison des familles de modèles, le
-> réglage des hyperparamètres et le traitement du déséquilibre
-> dépendent du 15 décembre, et l'énoncé le signale partie par partie.
-> Commencez le 1er décembre, pas le 16.
+> 1er décembre, les chapitres 6 à 8 le 15 décembre, et le D2 est dû le
+> 4 janvier. Dès le 1er décembre, vous faites les parties 1 et 2 : cadrer,
+> poser la baseline, entraîner un premier modèle et l'évaluer. Les parties 3
+> à 5 (préparer les variables, comparer et régler deux modèles, décider)
+> attendent le 15 décembre. Commencez le 1er décembre, pas le 16.
 
 ---
 

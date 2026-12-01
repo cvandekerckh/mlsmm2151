@@ -76,8 +76,8 @@ dépôt à terme ?**
 - **`duration` est une fuite de données.** C'est la durée de l'appel en
   secondes. Elle n'est connue qu'une fois l'appel terminé, donc une fois la
   réponse connue. Elle est extrêmement prédictive et strictement inutilisable.
-  La documentation UCI le dit explicitement. La repérer et la retirer fait
-  partie de la note.
+  La documentation UCI le dit explicitement. Le notebook du devoir la retire
+  pour vous.
 - **`pdays` vaut `999` dans 96,3 % des cas** : le client n'avait jamais été
   contacté auparavant. C'est une valeur sentinelle, pas une durée. La traiter
   comme un nombre de jours fausse tout.

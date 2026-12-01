@@ -98,7 +98,7 @@ effectif du quadrimestre, avec les deux autres cours, en deux moitiés
 Une séance pleine compte 150 minutes de notebooks ; les 30 minutes restantes vont à
 l'ouverture, à la pause et à la clôture. La séance 1 en a compté 75 : le reste
 est allé à l'inscription et à la mise en route de Colab. La séance 3 en compte
-145, le reste allant au lancement du devoir 2, et la séance 4 en compte 125. Les séances sont interactives : chaque
+125, le reste allant au lancement du devoir 2, et la séance 4 en compte 125. Les séances sont interactives : chaque
 notebook alterne explication, démonstration et **hack-time**, cinq à dix
 minutes pour modifier du code et regarder ce qui change. Venez avec un
 ordinateur.
@@ -175,7 +175,7 @@ Les devoirs :
 | Devoir | Matière | Publié | Dû | Poids |
 |---|---|---|---|---|
 | [D1 Exploration et nettoyage](devoirs/devoir-1-preparation/) | Ch2 et Ch3 | 27/11 | **13/12** | 15 % |
-| [D2 Modélisation supervisée](devoirs/devoir-2-supervise/) | Ch4 à Ch9 | 01/12 | **04/01** | 25 % |
+| [D2 Modélisation supervisée](devoirs/devoir-2-supervise/) | Ch4 à Ch8 | 01/12 | **04/01** | 25 % |
 | [D3 Apprentissage non supervisé](devoirs/devoir-3-non-supervise/) | Ch10 et Ch11 | 18/12 | **10/01** | 10 % |
 
 Les devoirs ne sont pas évalués sur le seul fait que le code tourne. La qualité

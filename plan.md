@@ -96,13 +96,10 @@ apprend d'abord à juger un résultat, les modèles s'ouvrent au chapitre 6.
 
 #### 4.8. La validation croisée (Cross Validation)
 
-#### 4.9. Les variantes : K blocs, leave-one-out, stratifiée, temporelle
+#### 4.9. Les variantes : K blocs, leave-one-out, temporelle
 
-#### 4.10. Le test, une seule fois
-
-#### 4.11. Les fuites de données (Data Leakage)
-
-#### 4.12. Deux erreurs, trois diagnostics
+Dans les slides seulement : le jeu de test ouvert une seule fois, les fuites de
+données (Data Leakage), et la grille « deux erreurs, trois diagnostics ».
 
 ---
 
@@ -120,13 +117,13 @@ apprend d'abord à juger un résultat, les modèles s'ouvrent au chapitre 6.
 
 #### 5.4. L'accuracy et son piège : le déséquilibre des classes
 
-#### 5.5. Matrice de confusion, précision et rappel
+#### 5.5. Matrice de confusion, erreurs de type 1 et 2, recall et précision
 
 #### 5.6. Le F-score
 
 #### 5.7. Seuil de décision et compromis entre erreurs
 
-#### 5.8. La courbe ROC (Receiver Operating Characteristic) et l'AUC (Area Under the Curve)
+#### 5.8. La courbe ROC (Receiver Operating Characteristic), l'AUC (Area Under the Curve) et la courbe précision-recall
 
 #### 5.9. Choisir la métrique avant le modèle
 
@@ -190,7 +187,6 @@ La validation croisée (sections 4.7 à 4.9) est supposée acquise.
 * Pondération des classes (`class_weight`)
 * Rééchantillonnage
 * Choix du seuil de décision
-* Validation croisée stratifiée (`StratifiedKFold`)
 
 ---
 
@@ -254,9 +250,9 @@ La validation croisée (sections 4.7 à 4.9) est supposée acquise.
 
 **Le cours a été resserré en novembre et décembre 2026**, pour tenir en six
 séances sans les surcharger. Ont été retirés : les modèles supervisés avancés
-(KNN, SVM, réseaux de neurones), la validation temporelle et le backtesting, ainsi que les courbes ROC et
-précision-rappel et l'évaluation des probabilités. La validation croisée a
-rejoint l'évaluation des modèles (chapitre 5) ; la recherche d'hyperparamètres
+(KNN, SVM, réseaux de neurones), le backtesting et l'évaluation des
+probabilités. La validation croisée est vue avec les fondements (chapitre 4),
+où la validation temporelle est seulement décrite ; la recherche d'hyperparamètres
 et le déséquilibre de classes forment le chapitre 8. Les chapitres ont été
 renumérotés dans l'ordre des séances.
 
