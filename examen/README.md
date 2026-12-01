@@ -75,10 +75,10 @@ reflète l'importance à l'examen, pas le temps passé en séance.
 | Ch3 Exploration et nettoyage | ●● | Diagnostic de qualité, manquants, aberrantes, et surtout **le raisonnement** derrière chaque traitement |
 | **Ch4 Fondements et validation** | ●●●● | Baseline, sous- et surapprentissage, **compromis biais-variance**, découpage en entraînement et validation, lecture des deux erreurs, validation croisée et ses variantes (K blocs, leave-one-out, temporelle). Vus dans les slides seulement : le jeu de test ouvert une seule fois et les fuites de données |
 | **Ch5 Évaluation** | ●●●● | **Le chapitre le plus important.** MAE, RMSE, R², résidus ; accuracy et déséquilibre des classes, matrice de confusion et erreurs de type 1 et 2, recall, taux de faux positifs, précision, F-score, seuil de décision, courbe ROC et AUC, courbe précision-recall, choix de la métrique |
-| Ch6 Linéaires et arbres | ●● | Quand utiliser quoi, régularisation, interprétation des coefficients |
+| Ch6 Modèles supervisés | ●●● | Ce que chaque famille fait (linéaires, à distances, arbres et ensembles, réseaux de neurones), lequel sert en régression, en classification ou aux deux, régularisation, bagging contre boosting, interprétation des coefficients, quand utiliser quoi |
 | Ch7 Transformation | ●● | Encodage, mise à l'échelle, pipelines, pourquoi le pipeline évite une fuite |
-| Ch8 Hyperparamètres et déséquilibre | ●● | Recherche sur grille ou aléatoire, pourquoi on règle en validation croisée, stratégies face au déséquilibre des classes |
-| Ch9 Ensemble learning | ●● | Bagging contre boosting, ce que chacun corrige |
+| Ch8 Pipeline et hyperparamètres | ●● | Pourquoi le prétraitement entre dans le pipeline, recherche sur grille ou aléatoire, pourquoi on règle en validation croisée |
+| Ch9 Déséquilibre de classes | ● | Pondération des classes, rééchantillonnage, choix du seuil |
 | Ch10 Clustering | ●● | Choix du nombre de clusters, évaluation d'une segmentation, K-Means contre DBSCAN |
 | Ch11 Réduction de dimension | ●● | À quoi sert la PCA, comment interpréter des composantes |
 

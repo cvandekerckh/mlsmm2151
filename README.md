@@ -98,7 +98,7 @@ effectif du quadrimestre, avec les deux autres cours, en deux moitiés
 Une séance pleine compte 150 minutes de notebooks ; les 30 minutes restantes vont à
 l'ouverture, à la pause et à la clôture. La séance 1 en a compté 75 : le reste
 est allé à l'inscription et à la mise en route de Colab. La séance 3 en compte
-125, le reste allant au lancement du devoir 2, et la séance 4 en compte 125. Les séances sont interactives : chaque
+125, le reste allant au lancement du devoir 2. Les séances sont interactives : chaque
 notebook alterne explication, démonstration et **hack-time**, cinq à dix
 minutes pour modifier du code et regarder ce qui change. Venez avec un
 ordinateur.
@@ -111,8 +111,8 @@ ordinateur.
 | mar 01/12, 13h45 | **Séance 3** : [Ch4 Fondements du supervisé et validation](chapitres/ch04-fondements-validation/) · [Ch5 Évaluation des modèles](chapitres/ch05-evaluation-modeles/) |
 | mar 01/12, 13h45 | **Lancement du devoir** : [D2 Modélisation supervisée](devoirs/devoir-2-supervise/) |
 | dim 13/12, 23h59 | **Remise du devoir** : [D1 Exploration et nettoyage](devoirs/devoir-1-preparation/) |
-| mar 15/12, 9h45 | **Séance 4** : [Ch6 Modèles linéaires et arbres](chapitres/ch06-lineaires-arbres/) · [Ch7 Transformation des variables](chapitres/ch07-transformation-variables/) |
-| mar 15/12, 13h45 | **Séance 5** : [Ch8 Hyperparamètres et déséquilibre de classes](chapitres/ch08-hyperparametres-desequilibre/) · [Ch9 Ensemble learning](chapitres/ch09-ensemble-learning/) |
+| mar 15/12, 9h45 | **Séance 4** : [Ch6 Modèles supervisés](chapitres/ch06-modeles-supervises/) |
+| mar 15/12, 13h45 | **Séance 5** : [Ch7 Transformation des variables](chapitres/ch07-transformation-variables/) · [Ch8 Pipeline complet et hyperparamètres](chapitres/ch08-pipeline-hyperparametres/) · [Ch9 Déséquilibre de classes](chapitres/ch09-desequilibre-classes/) |
 | ven 18/12, 9h45 | **Séance 6** : [Ch10 Clustering](chapitres/ch10-clustering/) · [Ch11 Réduction de dimension](chapitres/ch11-reduction-dimension/), et synthèse du cours |
 | ven 18/12, 9h45 | **Lancement du devoir** : [D3 Apprentissage non supervisé](devoirs/devoir-3-non-supervise/) |
 | lun 04/01, 23h59 | **Remise du devoir** : [D2 Modélisation supervisée](devoirs/devoir-2-supervise/) |
@@ -202,7 +202,6 @@ Les pads de cette année :
 
 - **Séance 1** (ven 13/11) : https://mensuel.framapad.org/p/3d1ffi6mcy-aomx?lang=fr
 - **Séance 2** (ven 27/11) : https://mensuel.framapad.org/p/9pdq9tko4a-aow9?lang=fr
-- **Séance 3** (mar 01/12) : https://mensuel.framapad.org/p/hycgvg8kct-aoz0?lang=fr
 
 Le dossier `students/` est le seul que vous pouvez modifier dans ce dépôt, et
 vous l'organisez comme vous voulez : notes, exercices, scripts à partager. Le

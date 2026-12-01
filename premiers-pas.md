@@ -65,6 +65,10 @@ Première chose à faire dans chaque notebook : `Fichier` >
 où vos notes et vos modifications sont conservées. Le notebook d'origine,
 lui, reste intact.
 
+Vous préférez travailler sur votre ordinateur plutôt que dans Colab ? Le
+[tutoriel VS Code](tutoriel-vscode.md), facultatif, installe VS Code et les
+paquets du cours avec uv.
+
 ---
 
 ## 4. Votre dépôt de devoir : Colab et GitHub Desktop

@@ -1,6 +1,6 @@
 # Chapitre 7 : Transformation et ingénierie des variables
 
-**Séance 4**, mardi 15 décembre, matin · **Durée estimée : 50 minutes**
+**Séance 5**, mardi 15 décembre, après-midi · **Durée estimée : 50 minutes**
 
 Transformer des colonnes en variables utilisables par un modèle, et enfermer ces transformations dans un pipeline reproductible.
 
@@ -14,7 +14,7 @@ Transformer des colonnes en variables utilisables par un modèle, et enfermer ce
 
 ## Prérequis
 
-Chapitres 3 à 6.
+Chapitres 3 à 6. Les modèles du chapitre 6 servent ici à mesurer ce qu'une transformation apporte.
 
 ## Pont avec Data Analytics
 

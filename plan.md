@@ -131,25 +131,70 @@ Le reste de la séance : lancement du devoir 2.
 
 ---
 
-### Chapitre 6 – Modèles linéaires et arbres de décision *(séance 4, mar 15/12 matin)*
+### Chapitre 6 – Modèles supervisés *(séance 4, mar 15/12 matin)*
 
-#### 6.1. Régression linéaire
+Huit modèles, du plus simple au plus souple. Chacun porte une étiquette :
+**[régression]**, **[classification]** ou **[les deux]**. Quand un modèle fait
+les deux, scikit-learn en donne deux versions, nommées entre parenthèses.
 
-#### 6.2. Régression logistique
+**Les modèles linéaires : une somme pondérée**
 
-#### 6.3. Régularisation
+#### 6.1. Régression linéaire **[régression]**
 
-* Ridge (L2)
-* Lasso (L1)
-* Elastic Net
+* Un coefficient par variable, et comment le lire
 
-#### 6.4. Arbres de décision
+#### 6.2. Régularisation **[régression]**
 
-#### 6.5. Interprétation des modèles linéaires et des arbres
+* Le problème : des coefficients qui s'emballent, soit le surapprentissage du chapitre 4
+* Ridge (L2), Lasso (L1), Elastic Net
+
+#### 6.3. Régression logistique **[classification]**
+
+* De la somme pondérée à une probabilité, puis à une classe par le seuil du chapitre 5
+* La même régularisation, réglée par `C`
+
+**Les modèles à distances : ressembler à ses voisins**
+
+#### 6.4. K plus proches voisins, KNN **[les deux]** (`KNeighborsRegressor`, `KNeighborsClassifier`)
+
+* Moyenne des voisins en régression, vote des voisins en classification
+* `k` comme bouton de liberté, et la mise à l'échelle obligatoire
+
+#### 6.5. Machines à vecteurs de support, SVM **[les deux]** (`SVR`, `SVC`)
+
+* La marge, puis le noyau pour les frontières non linéaires
+* Surtout utilisées en classification
+
+**Les arbres et leurs ensembles : une suite de questions**
+
+#### 6.6. Arbre de décision **[les deux]** (`DecisionTreeRegressor`, `DecisionTreeClassifier`)
+
+* Moyenne de la feuille en régression, classe majoritaire en classification
+* `max_depth` : un arbre profond apprend par cœur
+
+#### 6.7. Random Forest **[les deux]** (`RandomForestRegressor`, `RandomForestClassifier`)
+
+* Le bagging : beaucoup d'arbres sur des échantillons tirés au hasard, dont on fait la moyenne
+
+#### 6.8. XGBoost **[les deux]** (`XGBRegressor`, `XGBClassifier`)
+
+* Le boosting : des arbres ajoutés un à un, chacun corrigeant les erreurs des précédents
+
+**Les réseaux de neurones : des couches de sommes pondérées**
+
+#### 6.9. Réseau de neurones **[les deux]** (`MLPRegressor`, `MLPClassifier`)
+
+* Des régressions logistiques empilées en couches
+* Puissant sur les images et le texte, rarement le meilleur sur un tableau
+
+#### 6.10. Quel modèle pour quel problème ?
+
+* Un tableau de synthèse : type de problème, interprétabilité, besoin de mise à l'échelle, coût de calcul
+* Interpréter : coefficients, règles d'un arbre, importance des variables
 
 ---
 
-### Chapitre 7 – Transformation et ingénierie des variables *(séance 4, mar 15/12 matin)*
+### Chapitre 7 – Transformation et ingénierie des variables *(séance 5, mar 15/12 après-midi)*
 
 #### 7.1. Encodage des variables catégorielles
 
@@ -169,44 +214,34 @@ Le reste de la séance : lancement du devoir 2.
 
 ---
 
-### Chapitre 8 – Optimisation des hyperparamètres et déséquilibre de classes *(séance 5, mar 15/12 après-midi)*
+### Chapitre 8 – Pipeline complet et optimisation des hyperparamètres *(séance 5, mar 15/12 après-midi)*
 
 La validation croisée (sections 4.7 à 4.9) est supposée acquise.
 
-#### 8.1. Paramètres et hyperparamètres
+#### 8.1. Le pipeline complet : prétraitement et modèle dans un seul objet
 
-#### 8.2. Recherche d'hyperparamètres
+* Le prétraitement du chapitre 7, suivi d'un modèle du chapitre 6
+* Évalué en validation croisée, il est réajusté à chaque bloc : aucune fuite
+
+#### 8.2. Paramètres et hyperparamètres
+
+#### 8.3. Recherche d'hyperparamètres
 
 * Recherche sur grille (`GridSearchCV`)
 * Recherche aléatoire (`RandomizedSearchCV`)
+* Régler à la fois le prétraitement et le modèle, à travers le pipeline
 
-#### 8.3. Le piège : choisir et évaluer sur les mêmes données
-
-#### 8.4. Gestion du déséquilibre des classes
-
-* Pondération des classes (`class_weight`)
-* Rééchantillonnage
-* Choix du seuil de décision
+#### 8.4. Le piège : choisir et évaluer sur les mêmes données
 
 ---
 
-### Chapitre 9 – Ensemble Learning *(séance 5, mar 15/12 après-midi)*
+### Chapitre 9 – Déséquilibre de classes *(séance 5, mar 15/12 après-midi)*
 
-#### 9.1. Pourquoi combiner plusieurs modèles ?
+#### 9.1. Pondération des classes (`class_weight`)
 
-#### 9.2. Bagging
+#### 9.2. Rééchantillonnage
 
-* Bootstrap Sampling
-* Random Forest
-
-#### 9.3. Boosting
-
-* Gradient Boosting
-* XGBoost
-
-#### 9.4. Stacking
-
-#### 9.5. Comparaison des approches d’ensemble
+#### 9.3. Choix du seuil de décision
 
 ---
 
@@ -249,15 +284,13 @@ La validation croisée (sections 4.7 à 4.9) est supposée acquise.
 ## Note sur l'ordre des chapitres
 
 **Le cours a été resserré en novembre et décembre 2026**, pour tenir en six
-séances sans les surcharger. Ont été retirés : les modèles supervisés avancés
-(KNN, SVM, réseaux de neurones), le backtesting et l'évaluation des
-probabilités. La validation croisée est vue avec les fondements (chapitre 4),
-où la validation temporelle est seulement décrite ; la recherche d'hyperparamètres
-et le déséquilibre de classes forment le chapitre 8. Les chapitres ont été
-renumérotés dans l'ordre des séances.
+séances sans les surcharger. Ont été retirés : le stacking, le backtesting et
+l'évaluation des probabilités. La validation croisée est vue avec les
+fondements (chapitre 4), où la validation temporelle est seulement décrite.
+Les chapitres sont numérotés dans l'ordre des séances.
 
 L'ordre d'enseignement suit une logique : le cadre d'abord, les modèles
-ensuite, les variables après.
+ensuite, les variables et le réglage après.
 
 **Le cadre (chapitres 4 et 5) vient avant les modèles (chapitre 6).** À la
 séance 3, on apprend à découper, à comparer à une baseline, à valider et à
@@ -267,17 +300,19 @@ juge un modèle dont on ne sait pas encore comment il apprend. En échange,
 quand les modèles s'ouvrent à la séance 4, chacun est jugé correctement dès sa
 première apparition, et le devoir 2 peut démarrer le 1er décembre.
 
-**La transformation des variables (chapitre 7) vient après les premiers
-modèles.** Encoder, mettre à l'échelle ou créer une variable ne se justifie
-que par ce que le modèle y gagne. Placé après les chapitres 4 à 6, ce chapitre
-soigne les variables en mesurant ce que chaque transformation apporte, au lieu
-de s'en remettre à une vérification à l'œil.
+**Tous les modèles tiennent en une séance (chapitre 6).** La séance 4 les
+présente par familles, du plus simple au plus souple : linéaires, à
+distances, arbres et ensembles, réseaux de neurones. Random Forest et XGBoost
+y suivent directement l'arbre de décision qu'ils combinent. Chaque modèle est
+étiqueté régression, classification ou les deux.
 
-**La recherche d'hyperparamètres (chapitre 8) vient juste avant l'ensemble
-learning (chapitre 9).** Régler `n_estimators`, `max_depth` ou `learning_rate`
-n'a aucun sens sans validation croisée (chapitre 4) ni méthode de recherche.
-Les voir dans l'autre ordre oblige à faire semblant pendant une séance
-entière.
+**La séance 5 est orientée variables, puis réglage (chapitres 7 à 9).**
+Encoder, mettre à l'échelle, créer ou sélectionner une variable ne se
+justifie que par ce que le modèle y gagne : le chapitre 7 vient donc après
+les modèles. Le chapitre 8 réunit prétraitement et modèle dans un pipeline
+complet, parce que c'est cet objet entier que l'on règle : la recherche
+d'hyperparamètres n'a aucun sens sans validation croisée (chapitre 4), et
+elle n'est honnête que si le prétraitement est réajusté à chaque bloc.
 
 Le chapitre 2 gagne par ailleurs une section 2.4 sur le stockage des données,
 absente du plan initial : elle porte une habitude professionnelle que le cours
