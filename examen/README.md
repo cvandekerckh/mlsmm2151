@@ -78,7 +78,7 @@ reflète l'importance à l'examen, pas le temps passé en séance.
 | Ch6 Modèles supervisés | ●●● | Ce que chaque famille fait (linéaires, à distances, arbres et ensembles, réseaux de neurones), lequel sert en régression, en classification ou aux deux, régularisation, bagging contre boosting, interprétation des coefficients, quand utiliser quoi |
 | Ch7 Transformation | ●● | Encodage, mise à l'échelle, pipelines, pourquoi le pipeline évite une fuite |
 | Ch8 Pipeline et hyperparamètres | ●● | Pourquoi le prétraitement entre dans le pipeline, recherche sur grille ou aléatoire, pourquoi on règle en validation croisée |
-| Ch9 Déséquilibre de classes | ● | Pondération des classes, rééchantillonnage, choix du seuil |
+| Ch9 Travailler sur sa machine | | Hors examen : un tutoriel pratique |
 | Ch10 Clustering | ●● | Choix du nombre de clusters, évaluation d'une segmentation, K-Means contre DBSCAN |
 | Ch11 Réduction de dimension | ●● | À quoi sert la PCA, comment interpréter des composantes |
 

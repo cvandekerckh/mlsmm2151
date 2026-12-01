@@ -66,7 +66,7 @@ Les bonus sont facultatifs : un devoir sans bonus peut obtenir 20.
 
 | | |
 |---|---|
-| **+1** | Un modèle d'ensemble, ou une stratégie face au déséquilibre (`class_weight`), ajouté au tableau et comparé honnêtement |
+| **+1** | Un modèle d'ensemble (Random Forest, XGBoost), ajouté au tableau et comparé honnêtement |
 | **+1** | Interprétation du modèle (coefficients, importances) reliée au métier |
 | **-2** | Variante individuelle non utilisée |
 | **-2** | Usage d'IA non déclaré alors qu'il est manifeste |

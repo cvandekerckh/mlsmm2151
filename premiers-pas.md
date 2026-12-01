@@ -66,8 +66,8 @@ où vos notes et vos modifications sont conservées. Le notebook d'origine,
 lui, reste intact.
 
 Vous préférez travailler sur votre ordinateur plutôt que dans Colab ? Le
-[tutoriel VS Code](tutoriel-vscode.md), facultatif, installe VS Code et les
-paquets du cours avec uv.
+[tutoriel VS Code](tutoriel-vscode.md), fait en séance 5, installe VS Code et
+les paquets du cours avec uv.
 
 ---
 

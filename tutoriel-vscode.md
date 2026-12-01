@@ -1,9 +1,9 @@
 # Tutoriel : exécuter un notebook dans VS Code, avec uv
 
-*MLSMM2151 Data Science · Facultatif · 20 minutes, une seule fois*
+*MLSMM2151 Data Science · Chapitre 9 · Séance 5, mardi 15 décembre, après-midi · 35 minutes*
 
-Colab reste la voie par défaut du cours. Ce tutoriel propose une alternative :
-exécuter les notebooks **sur votre ordinateur**, dans VS Code. Vous y gagnez
+Colab reste utilisable jusqu'à la fin du cours. Ce tutoriel installe une
+alternative, que nous mettons en place ensemble en séance : exécuter les notebooks **sur votre ordinateur**, dans VS Code. Vous y gagnez
 trois choses : plus de téléchargement du notebook à chaque séance de travail,
 un notebook qui s'ouvre sans connexion, et des paquets dont vous connaissez la
 version.

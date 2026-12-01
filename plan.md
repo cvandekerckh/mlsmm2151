@@ -235,13 +235,15 @@ La validation croisée (sections 4.7 à 4.9) est supposée acquise.
 
 ---
 
-### Chapitre 9 – Déséquilibre de classes *(séance 5, mar 15/12 après-midi)*
+### Chapitre 9 – Travailler sur sa machine, avec VS Code et uv *(séance 5, mar 15/12 après-midi)*
 
-#### 9.1. Pondération des classes (`class_weight`)
+Un tutoriel pratique, sans notebook : [`tutoriel-vscode.md`](tutoriel-vscode.md).
 
-#### 9.2. Rééchantillonnage
+#### 9.1. Installer VS Code et uv
 
-#### 9.3. Choix du seuil de décision
+#### 9.2. Créer l'environnement d'un projet et y installer les paquets
+
+#### 9.3. Exécuter un notebook, puis commit et push
 
 ---
 
@@ -284,8 +286,10 @@ La validation croisée (sections 4.7 à 4.9) est supposée acquise.
 ## Note sur l'ordre des chapitres
 
 **Le cours a été resserré en novembre et décembre 2026**, pour tenir en six
-séances sans les surcharger. Ont été retirés : le stacking, le backtesting et
-l'évaluation des probabilités. La validation croisée est vue avec les
+séances sans les surcharger. Ont été retirés : le stacking, le traitement du
+déséquilibre de classes (pondération, rééchantillonnage), le backtesting et
+l'évaluation des probabilités. Le déséquilibre reste vu au chapitre 5, par ses
+effets sur l'accuracy et par le choix du seuil. La validation croisée est vue avec les
 fondements (chapitre 4), où la validation temporelle est seulement décrite.
 Les chapitres sont numérotés dans l'ordre des séances.
 
@@ -306,13 +310,17 @@ distances, arbres et ensembles, réseaux de neurones. Random Forest et XGBoost
 y suivent directement l'arbre de décision qu'ils combinent. Chaque modèle est
 étiqueté régression, classification ou les deux.
 
-**La séance 5 est orientée variables, puis réglage (chapitres 7 à 9).**
+**La séance 5 est orientée variables, puis réglage (chapitres 7 et 8).**
 Encoder, mettre à l'échelle, créer ou sélectionner une variable ne se
 justifie que par ce que le modèle y gagne : le chapitre 7 vient donc après
 les modèles. Le chapitre 8 réunit prétraitement et modèle dans un pipeline
 complet, parce que c'est cet objet entier que l'on règle : la recherche
 d'hyperparamètres n'a aucun sens sans validation croisée (chapitre 4), et
 elle n'est honnête que si le prétraitement est réajusté à chaque bloc.
+
+**Le chapitre 9 est un tutoriel pratique.** Il clôt la séance 5 : une fois
+le pipeline complet écrit, on apprend à l'exécuter sur sa propre machine,
+avec VS Code et uv, pour finir le devoir 2 sans dépendre de Colab.
 
 Le chapitre 2 gagne par ailleurs une section 2.4 sur le stockage des données,
 absente du plan initial : elle porte une habitude professionnelle que le cours
