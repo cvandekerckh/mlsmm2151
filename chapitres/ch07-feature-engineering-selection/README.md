@@ -12,7 +12,7 @@ Transformer, créer et choisir les variables. Au chapitre 6, tous les modèles b
 - mettre les variables à l'échelle, et dire quels modèles en ont besoin et pourquoi ;
 - réunir le prétraitement et le modèle dans un seul `Pipeline` scikit-learn ;
 - créer une variable à partir d'une hypothèse, et mesurer ce qu'elle apporte en validation croisée ;
-- donner quatre raisons de retirer une variable, et comparer trois façons de choisir : par filtre, par le modèle, par essais.
+- donner cinq raisons de retirer une variable, et comparer trois façons de choisir : par filtre, par le modèle, par essais.
 
 ## Notebooks
 

@@ -228,7 +228,7 @@ façon : même modèle, avec et sans lui, en validation croisée (chapitre 4).
 
 #### 7.6. Pourquoi retirer une variable
 
-* Constante, identifiant, redondante, fuite
+* Constante, identifiant, redondante, peu prédictive (par milliers, elle dégrade le modèle), fuite
 
 #### 7.7. Trois familles de méthodes de sélection
 
