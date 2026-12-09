@@ -267,10 +267,10 @@ La validation croisée (sections 4.7 à 4.9) est supposée acquise.
 
 ### Interlude – Travailler sur sa machine, avec VS Code et uv *(séance 5, mar 15/12 après-midi)*
 
-Pas un chapitre : un tutoriel pratique, sans notebook ni matière d'examen, [`tutoriel-vscode.md`](tutoriel-vscode.md). On y apprend à :
+Pas un chapitre : un tutoriel pratique et facultatif, sans notebook ni matière d'examen, [`tutoriel-vscode.md`](tutoriel-vscode.md). On y apprend à :
 
 * Installer VS Code et uv
-* Créer l'environnement d'un projet et y installer les paquets
+* Faire d'un dossier un projet uv (`uv init`, `uv add`) : uv écrit la liste, les versions et `.venv`
 * Exécuter un notebook, puis commit et push
 
 ---
@@ -350,8 +350,9 @@ elle n'est honnête que si le prétraitement est réajusté à chaque bloc.
 matière d'examen et ne prend pas de numéro. Il se place au milieu de la
 séance 5, juste avant la pause : une installation qui traîne déborde sur la
 pause, pas sur le cours. On y apprend à exécuter un notebook sur sa propre
-machine, avec VS Code et uv : le devoir 2 peut ensuite avancer dans cet
-environnement.
+machine, avec VS Code et uv, en prenant le dépôt du devoir 2 pour exemple. Il
+est facultatif : le devoir 2 peut tout à fait continuer dans Colab, et la
+correction ne dépend pas de l'outil.
 
 Le chapitre 2 gagne par ailleurs une section 2.4 sur le stockage des données,
 absente du plan initial : elle porte une habitude professionnelle que le cours
