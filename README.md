@@ -95,7 +95,7 @@ effectif du quadrimestre, avec les deux autres cours, en deux moitiés
 
 ### Calendrier spécifique de ce cours
 
-Une séance pleine compte 150 minutes de notebooks ; les 30 minutes restantes vont à
+Une séance pleine compte 150 minutes de cours, théorie sur slides et notebooks ; les 30 minutes restantes vont à
 l'ouverture, à la pause et à la clôture. La séance 1 en a compté 75 : le reste
 est allé à l'inscription et à la mise en route de Colab. La séance 3 en compte
 125, le reste allant au lancement du devoir 2. Les séances sont interactives : chaque

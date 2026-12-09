@@ -1,20 +1,29 @@
 # Chapitre 6 : Modèles supervisés
 
-**Séance 4**, mardi 15 décembre, matin · **Durée estimée : 150 minutes**
+**Séance 4**, mardi 15 décembre, matin · **Durée estimée : 150 minutes**, dont 60 de théorie sur slides et 90 de notebooks
 
-Huit modèles, du plus simple au plus souple, chacun présenté avec le problème qu'il résout : régression, classification, ou les deux.
+Les modèles les plus utilisés en data science, du plus simple au plus souple. Chacun arrive avec le problème qu'il résout, son idée, un peu de maths, et une étiquette : régression, classification, ou les deux.
 
-> ⚠️ Ce chapitre n'est pas encore rédigé. Les notebooks ci-dessous
-> existent mais sont vides ; leur contenu sera publié avant la séance 4.
+## Objectifs
+
+À la fin de ce chapitre, vous saurez :
+
+- dire, pour chaque modèle, s'il sert en régression, en classification ou aux deux, et à quelle famille il appartient ;
+- expliquer en une phrase comment chacun prédit : une somme pondérée, des voisins, une marge, une suite de questions, des couches ;
+- lire les coefficients d'un modèle linéaire, et dire ce que la régularisation leur fait ;
+- distinguer bagging (Random Forest) et boosting (XGBoost), et ce que chacun corrige ;
+- comparer plusieurs modèles en validation croisée, et choisir en pesant le score contre la lisibilité.
 
 ## Notebooks
 
 | # | Notebook | Durée | Ouvrir |
 |---|---|---|---|
-| 1 | Modèles linéaires : régression linéaire, régularisation, régression logistique | 40 min | *bientôt disponible, le 15/12* |
-| 2 | Voisins et marges : KNN et SVM | 30 min | *bientôt disponible, le 15/12* |
-| 3 | Arbres et ensembles : arbre de décision, Random Forest, XGBoost | 50 min | *bientôt disponible, le 15/12* |
-| 4 | Réseaux de neurones, et quel modèle choisir | 30 min | *bientôt disponible, le 15/12* |
+| 1 | Modèles linéaires : régression linéaire, régularisation, régression logistique | 25 min | *bientôt disponible, le 15/12* |
+| 2 | Voisins et marges : KNN et SVM | 20 min | *bientôt disponible, le 15/12* |
+| 3 | Arbres et ensembles : arbre de décision, Random Forest, XGBoost | 30 min | *bientôt disponible, le 15/12* |
+| 4 | Réseaux de neurones, et quel modèle choisir | 15 min | *bientôt disponible, le 15/12* |
+
+Chaque notebook contient un hack-time toutes les dix minutes environ, et ouvre chaque modèle sur le schéma des slides.
 
 ## Prérequis
 
