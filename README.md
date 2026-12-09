@@ -71,8 +71,7 @@ mlsmm2151/
 ├── utils/              Code partagé, dont le chargement des données
 ├── plan.md             Le plan détaillé, chapitre par chapitre
 ├── CONTRIBUTING.md     Comment publier dans students/
-├── requirements.txt    Les paquets du cours, pour pip et Colab
-├── pyproject.toml      La même liste pour uv, avec uv.lock : `uv sync` (voir tutoriel-vscode.md)
+├── pyproject.toml      Les paquets du cours, avec uv.lock : `uv sync` (voir tutoriel-vscode.md)
 └── README.md
 ```
 

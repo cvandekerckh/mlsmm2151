@@ -270,7 +270,7 @@ La validation croisée (sections 4.7 à 4.9) est supposée acquise.
 Pas un chapitre : un tutoriel pratique et facultatif, sans notebook ni matière d'examen, [`tutoriel-vscode.md`](tutoriel-vscode.md). On y apprend à :
 
 * Installer VS Code et uv
-* Faire d'un dossier un projet uv (`uv init`, `uv add`) : uv écrit la liste, les versions et `.venv`
+* Installer l'environnement d'un projet avec `uv sync`, à partir du `pyproject.toml` et du `uv.lock` du cours
 * Exécuter un notebook, puis commit et push
 
 ---

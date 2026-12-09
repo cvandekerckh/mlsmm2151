@@ -30,9 +30,9 @@ rangé dans le dossier du projet, avec son propre Python et ses propres
 paquets. Ce que vous installez pour le devoir 2 ne dérange aucun autre
 projet, et inversement.
 
-**uv** gère cet environnement pour vous. Vous lui dites quels paquets le
-projet utilise ; il écrit la liste, choisit les versions, crée `.venv` et
-l'installe. Vous ne fabriquez rien à la main.
+**uv** gère cet environnement pour vous. Il lit la liste des paquets du
+projet, télécharge le bon Python, crée `.venv` et y installe le tout, en une
+commande. Vous ne fabriquez rien à la main.
 
 ![Le dossier du dépôt contient les fichiers écrits par uv et le dossier .venv, et le noyau relie le notebook à cet environnement](images/vscode-environnement.png)
 
@@ -40,17 +40,35 @@ Voici ce que vous croiserez dans le dossier, et qui l'écrit :
 
 | | Ce que c'est | Qui l'écrit | Dans le dépôt ? |
 |---|---|---|---|
-| `requirements.txt` | La liste des paquets, au format simple que lisent pip et Colab | L'enseignant, déjà fait | Oui, déjà là |
-| `pyproject.toml` | **La liste du projet, pour uv** : les paquets et la version de Python | uv, avec `uv init` puis `uv add` (étape 3) | Oui, vous pouvez le commit |
-| `uv.lock` | **Les versions exactes** retenues pour chaque paquet, pour réinstaller à l'identique | uv, automatiquement | Oui, vous pouvez le commit |
+| `pyproject.toml` | **Ce que le projet demande** : la version de Python et les paquets, chacun avec une version *minimale* | L'enseignant : c'est celui du cours, vous le téléchargez (étape 3) | Oui, vous pouvez le commit |
+| `uv.lock` | **Ce que uv installe** : la version *exacte* de chaque paquet, y compris ceux que personne n'a demandés | uv, à partir de `pyproject.toml` ; fourni avec lui | Oui, vous pouvez le commit |
 | `.venv` | **Le résultat** : un Python et les paquets installés, rien d'autre | uv, automatiquement | Non, git l'ignore |
 | uv | **L'outil** qui fait tout cela | Vous l'installez une fois (étape 2) | Non, il est sur votre ordinateur |
 
-Vous n'écrivez donc **jamais** `.venv`, `uv.lock` ni `pyproject.toml`
-vous-même, et vous n'y touchez pas. Votre rôle se limite à donner des ordres à
-uv : `uv add pandas` ajoute pandas à la liste, fixe sa version et l'installe,
-en une commande. Si `.venv` s'abîme, rien n'est perdu : supprimez le dossier
-et lancez `uv sync`, uv le refabrique à l'identique à partir de `uv.lock`.
+La différence entre les deux fichiers se voit sur pandas :
+
+| | Ce qu'on y lit | Ce que cela veut dire |
+|---|---|---|
+| `pyproject.toml` | `"pandas>=2.0"` | N'importe quel pandas à partir de 2.0 convient |
+| `uv.lock` | `name = "pandas"`, `version = "3.1.2"` | Ce jour-là, uv a choisi et installé pandas 3.1.2, exactement |
+
+`pyproject.toml` est court : quelques lignes, les paquets que vous utilisez
+vraiment. `uv.lock` est long : pandas a lui-même besoin de `python-dateutil`,
+de `tzdata`, etc., et uv note la version exacte de chacun. Pour les dix
+paquets du cours, il en compte une soixantaine.
+
+Attention à un piège de lecture : `"optuna>=5.0"` ressemble à une version
+exacte, mais le `>=` dit « au moins ». Seul `uv.lock` fige les versions. C'est lui qui garantit que `uv sync`, sur un
+autre ordinateur ou dans six mois, réinstalle exactement les mêmes paquets.
+
+Vous n'écrivez donc **rien** de tout cela, et vous n'y touchez pas : votre
+seule commande est `uv sync`. Si `.venv` s'abîme, rien n'est perdu :
+supprimez le dossier et relancez `uv sync`, uv le refabrique à l'identique.
+
+Pour un nouveau projet, uv sait aussi écrire `pyproject.toml` lui-même, à
+partir de rien : vous lui nommez les paquets, il tient la liste et le
+`uv.lock`. Ce n'est pas l'objet de ce tutoriel, qui part de la liste du
+cours.
 
 Reste le **noyau** : le Python qui exécute les cellules d'un notebook. Vous
 direz à VS Code d'utiliser celui de `.venv` (étape 4).
@@ -90,37 +108,39 @@ Quand `everything's installed!` s'affiche, **quittez VS Code, toutes fenêtres
 fermées, puis rouvrez-le** : un terminal ouvert avant l'installation ne connaît
 pas uv. Dans un nouveau terminal, `uv --version` affiche un numéro de version.
 
-## 3. Faire du dépôt un projet uv
+## 3. Installer l'environnement du devoir
 
 1. `File` > `Open Folder...` : choisissez **le dossier de votre dépôt du
    devoir 2**, celui que GitHub Desktop a cloné. À la question `Do you trust
    the authors of the files in this folder?`, répondez
    `Yes, I trust the authors`.
-2. `Terminal` > `New Terminal` : le terminal s'ouvre dans ce dossier.
-3. Lancez ces deux commandes, l'une après l'autre :
+2. Téléchargez les deux fichiers du cours, [`pyproject.toml`](https://github.com/cvandekerckh/mlsmm2151/blob/main/pyproject.toml)
+   et [`uv.lock`](https://github.com/cvandekerckh/mlsmm2151/blob/main/uv.lock) :
+   sur chaque page, bouton `Download raw file` (la flèche vers le bas, en
+   haut à droite du fichier).
+3. Glissez-les depuis vos téléchargements dans l'explorateur de VS Code, à
+   gauche, à la racine du dossier, à côté de `notebook.ipynb`. Leur nom doit
+   rester exactement `pyproject.toml` et `uv.lock`.
+4. `Terminal` > `New Terminal` : le terminal s'ouvre dans ce dossier. Lancez :
 
 ```bash
-uv init --bare --python 3.12 --pin-python
+uv sync
 ```
 
-```bash
-uv add -r requirements.txt ipykernel
-```
+uv lit `pyproject.toml` : il y trouve la version de Python demandée (3.12,
+celle de Colab) et la liste des paquets. Il télécharge ce Python, crée
+`.venv` et y installe exactement les versions notées dans `uv.lock` : pandas,
+scikit-learn, mais aussi xgboost et optuna, et `ipykernel`, la pièce qui
+permet à VS Code d'exécuter un notebook. Tout ce dont le devoir 2 a besoin y
+est déjà.
 
-La première fait du dossier un projet uv : elle écrit `pyproject.toml`, une
-liste encore vide, et `.python-version`, qui retient Python 3.12, celui de
-Colab. La seconde remplit la liste avec les paquets de `requirements.txt`,
-plus `ipykernel`, la pièce qui permet à VS Code d'exécuter un notebook. Dans
-la foulée, uv télécharge Python 3.12, choisit les versions, les note dans
-`uv.lock`, crée `.venv` et y installe le tout.
+Comptez une ou deux minutes sur une bonne connexion. `.venv` apparaît dans
+l'explorateur, à gauche ; il n'entre pas dans votre dépôt, le `.gitignore`
+du devoir l'écarte déjà.
 
-Comptez une ou deux minutes sur une bonne connexion. Les nouveaux fichiers
-apparaissent dans l'explorateur de VS Code, à gauche. `.venv` n'entre pas
-dans votre dépôt : le `.gitignore` du devoir l'écarte déjà.
-
-**Plus tard, s'il vous manque un paquet** (au chapitre 8, `optuna`), une
-seule commande suffit : `uv add optuna`. Ajoutez aussi la ligne `optuna` à
-`requirements.txt`, pour que Colab et la correction l'installent eux aussi.
+Le `requirements.txt` de votre dépôt ne sert plus : `pyproject.toml` le
+remplace. Supprimez-le (clic droit dans l'explorateur, `Delete`), pour ne pas
+garder deux listes.
 
 ## 4. Ouvrir le notebook et choisir le noyau
 
@@ -143,9 +163,10 @@ télécharger. Dans VS Code, `File` > `Save` ; puis dans GitHub Desktop,
 
 Dans la liste `Changes` de GitHub Desktop :
 
-- `pyproject.toml`, `.python-version` et `uv.lock` : cochez-les, ils ne gênent
-  ni Colab ni la correction, et permettent de recréer votre environnement à
-  l'identique sur un autre ordinateur, avec `uv sync`.
+- `pyproject.toml`, `uv.lock`, et la suppression de `requirements.txt` :
+  cochez-les. Ils ne gênent ni Colab ni la correction, et permettent de
+  recréer votre environnement à l'identique sur un autre ordinateur, avec
+  `uv sync`.
 - `donnees.py` : **ne le cochez pas**. Le notebook l'a téléchargé pour charger
   les données.
 
@@ -192,10 +213,10 @@ pour que `Pull origin` continue de récupérer les nouveaux chapitres ; après u
 |---|---|---|
 | `uv` n'est pas reconnu, ou `command not found: uv` | Le terminal a été ouvert avant l'installation de uv | Quittez VS Code, toutes fenêtres fermées, et rouvrez-le |
 | Sur Windows, un message rouge cite `Activate.ps1` et `running scripts is disabled on this system` | VS Code essaie d'activer `.venv` dans le terminal, PowerShell bloque les scripts | Sans conséquence : uv trouve `.venv` sans l'activer. Continuez |
-| `File not found: requirements.txt`, ou `No pyproject.toml found` | Le terminal n'est pas dans le dossier du dépôt, ou `uv init` n'y a pas été lancé | `File` > `Open Folder...` sur le dossier du dépôt, un nouveau terminal, puis les deux commandes |
-| `Project is already initialized` | Vous avez relancé `uv init` | Rien à faire : passez à `uv add` |
+| ``No `pyproject.toml` found`` | Le terminal n'est pas dans le dossier du dépôt, ou le fichier n'y est pas, ou il a été renommé au téléchargement (`pyproject (1).toml`, `pyproject.toml.txt`) | `File` > `Open Folder...` sur le dossier du dépôt ; vérifiez que `pyproject.toml` et `uv.lock` sont à la racine, avec ces noms exacts ; un nouveau terminal, puis `uv sync` |
+| Un avertissement jaune `VIRTUAL_ENV=... does not match the project environment path .venv` | Un autre environnement (conda, par exemple) est actif dans le terminal | Sans conséquence : uv l'ignore et installe dans `.venv`. Continuez |
 | `Python Environments...` ou `.venv` manque dans la liste des noyaux | L'extension Python manque, ou vous avez ouvert le fichier seul et non le dossier | Vérifiez l'étape 1, puis `File` > `Open Folder...`, puis quittez et rouvrez VS Code |
 | Un bandeau `Restricted Mode`, et les cellules ne s'exécutent pas | Vous n'avez pas répondu `Yes, I trust the authors` | Dans le bandeau : `Manage`, puis `Trust` |
 | `No module named 'pandas'`, ou VS Code demande d'installer `ipykernel` | Le notebook tourne avec un autre Python que `.venv` | Cliquez sur le nom du noyau, en haut à droite, et choisissez `.venv` |
-| `No module named 'optuna'` (ou un autre paquet) | Le paquet n'est pas dans la liste du projet | `uv add optuna` dans le terminal, puis `Restart` du notebook |
-| Notebooks du cours : `import xgboost` échoue | Il lui manque une bibliothèque du système, que uv n'installe pas (`libomp` sur Mac) | Exécutez ce notebook-là dans Colab |
+| `No module named 'optuna'` (ou un autre paquet du cours) | `uv sync` n'a pas été lancé, ou le noyau n'est pas `.venv` | `uv sync` dans le terminal, vérifiez le noyau, puis `Restart` du notebook |
+| `import xgboost` échoue | Il lui manque une bibliothèque du système, que uv n'installe pas (`libomp` sur Mac) | Exécutez ce notebook-là dans Colab |

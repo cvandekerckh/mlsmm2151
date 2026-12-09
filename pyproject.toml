@@ -1,7 +1,6 @@
 # MLSMM2151 Data Science : l'environnement du cours, pour travailler sur sa machine.
 # Dans le dossier du dépôt, `uv sync` crée .venv et y installe exactement les
 # versions de uv.lock. On n'écrit ni .venv ni uv.lock à la main.
-# requirements.txt garde la même liste pour pip et pour Colab.
 
 [project]
 name = "mlsmm2151"
