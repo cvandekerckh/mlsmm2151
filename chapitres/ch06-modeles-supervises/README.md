@@ -19,7 +19,7 @@ Les modèles les plus utilisés en data science, du plus simple au plus souple. 
 | # | Notebook | Durée | Ouvrir |
 |---|---|---|---|
 | 1 | Modèles linéaires : régression linéaire, régularisation, régression logistique | 25 min | *bientôt disponible, le 15/12* |
-| 2 | Voisins et marges : KNN et SVM | 20 min | *bientôt disponible, le 15/12* |
+| 2 | Modèles à distances : KNN et SVM | 20 min | *bientôt disponible, le 15/12* |
 | 3 | Arbres et ensembles : arbre de décision, Random Forest, XGBoost | 30 min | *bientôt disponible, le 15/12* |
 | 4 | Réseaux de neurones, et quel modèle choisir | 15 min | *bientôt disponible, le 15/12* |
 
