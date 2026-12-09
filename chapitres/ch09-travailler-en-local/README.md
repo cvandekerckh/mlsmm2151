@@ -1,16 +1,16 @@
 # Chapitre 9 : Travailler sur sa machine, avec VS Code et uv
 
-**Séance 5**, mardi 15 décembre, après-midi · **Durée estimée : 35 minutes**
+**Séance 5**, mardi 15 décembre, après-midi, juste avant la pause · **Durée estimée : 30 minutes**
 
 Exécuter un notebook sur votre ordinateur plutôt que dans Colab, avec des paquets dont vous connaissez la version.
 
-Ce chapitre n'a pas de notebook : c'est un tutoriel pratique, à suivre pas à pas en séance, sur votre propre dépôt de devoir.
+Ce chapitre n'a pas de notebook : c'est un tutoriel pratique, à suivre pas à pas en séance, sur votre dépôt du devoir 2. Il se fait juste avant la pause : une installation qui traîne se termine pendant la pause.
 
 ## Tutoriel
 
 | # | Tutoriel | Durée | Ouvrir |
 |---|---|---|---|
-| 1 | Exécuter un notebook dans VS Code, avec uv | 35 min | [`tutoriel-vscode.md`](../../tutoriel-vscode.md) |
+| 1 | Exécuter un notebook dans VS Code, avec uv | 30 min | [`tutoriel-vscode.md`](../../tutoriel-vscode.md) |
 
 ## Objectifs
 
@@ -23,7 +23,7 @@ Ce chapitre n'a pas de notebook : c'est un tutoriel pratique, à suivre pas à p
 
 ## Prérequis
 
-Le tutoriel du devoir 1 : votre dépôt de devoir est cloné avec GitHub Desktop. Venez avec un ordinateur sur lequel vous pouvez installer un logiciel.
+Le tutoriel du devoir 1 : votre dépôt du devoir 2 est cloné avec GitHub Desktop. Venez avec un ordinateur sur lequel vous pouvez installer un logiciel.
 
 ## Pont avec Data Analytics
 

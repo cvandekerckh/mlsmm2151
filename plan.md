@@ -194,23 +194,49 @@ les deux, scikit-learn en donne deux versions, nommées entre parenthèses.
 
 ---
 
-### Chapitre 7 – Transformation et ingénierie des variables *(séance 5, mar 15/12 après-midi)*
+### Chapitre 7 – Feature engineering et feature selection *(séance 5, mar 15/12 après-midi)*
 
-#### 7.1. Encodage des variables catégorielles
+Transformer, créer et choisir les variables. Chaque geste se juge de la même
+façon : même modèle, avec et sans lui, en validation croisée (chapitre 4).
 
-#### 7.2. Standardisation et normalisation
+#### 7.1. Le constat : huit colonnes sur trente
 
-#### 7.3. Création de variables (Feature Engineering)
+* Du texte, des trous, des colonnes jamais essayées
 
-#### 7.4. Agrégations et variables dérivées
+#### 7.2. Encodage et valeurs manquantes
 
-#### 7.5. Sélection de variables
+* Encodage one-hot des variables catégorielles, et le piège de l'ordre inventé
+* Les valeurs manquantes ont été vues au chapitre 3 (section 3.3) : ici, la
+  valeur qui comble est apprise dans le pipeline, sur l'entraînement seulement
 
-#### 7.6. Pipelines de prétraitement avec Scikit-Learn
+#### 7.3. Mise à l'échelle (scaling)
 
-* Mesurer ce qu'une transformation apporte : même modèle, avec et sans elle,
-  en validation croisée (chapitre 4). L'hypothèse vérifiée à l'œil devient
-  une mesure.
+* Standardisation : retirer la moyenne, diviser par l'écart-type
+* Indispensable pour les modèles à distances (KNN, SVM), les réseaux de
+  neurones et les modèles pénalisés (Ridge, Lasso, régression logistique)
+* Inutile pour les arbres et leurs ensembles, sans effet sur les prédictions
+  d'une régression linéaire simple
+
+#### 7.4. Pipeline de prétraitement avec scikit-learn
+
+* `ColumnTransformer` : un traitement par type de colonne
+* Prétraitement et modèle dans un seul `Pipeline`
+
+#### 7.5. Création de variables
+
+* Une variable naît d'une hypothèse, et son gain se mesure
+
+#### 7.6. Pourquoi retirer une variable
+
+* Constante, identifiant, redondante, fuite
+
+#### 7.7. Trois familles de méthodes de sélection
+
+* Filtre (`SelectKBest`), intégrée (Lasso, importances d'une forêt), enveloppe (`RFE`)
+
+#### 7.8. Comparer les méthodes
+
+* Il en existe beaucoup d'autres : on les juge toutes de la même façon, avec et sans
 
 ---
 
@@ -229,9 +255,13 @@ La validation croisée (sections 4.7 à 4.9) est supposée acquise.
 
 * Recherche sur grille (`GridSearchCV`)
 * Recherche aléatoire (`RandomizedSearchCV`)
+* Recherche guidée, où chaque essai sert à choisir le suivant (Optuna) : en démonstration
 * Régler à la fois le prétraitement et le modèle, à travers le pipeline
 
 #### 8.4. Le piège : choisir et évaluer sur les mêmes données
+
+* Le score qui a servi à choisir n'est plus une estimation honnête
+* Le jeu de test, ouvert une seule fois ; la validation imbriquée est seulement citée
 
 ---
 
@@ -312,15 +342,17 @@ y suivent directement l'arbre de décision qu'ils combinent. Chaque modèle est
 
 **La séance 5 est orientée variables, puis réglage (chapitres 7 et 8).**
 Encoder, mettre à l'échelle, créer ou sélectionner une variable ne se
-justifie que par ce que le modèle y gagne : le chapitre 7 vient donc après
-les modèles. Le chapitre 8 réunit prétraitement et modèle dans un pipeline
+justifie que par ce que le modèle y gagne : le chapitre 7, feature
+engineering et feature selection, vient donc après les modèles. Le chapitre 8 réunit prétraitement et modèle dans un pipeline
 complet, parce que c'est cet objet entier que l'on règle : la recherche
 d'hyperparamètres n'a aucun sens sans validation croisée (chapitre 4), et
 elle n'est honnête que si le prétraitement est réajusté à chaque bloc.
 
-**Le chapitre 9 est un tutoriel pratique.** Il clôt la séance 5 : une fois
-le pipeline complet écrit, on apprend à l'exécuter sur sa propre machine,
-avec VS Code et uv, pour finir le devoir 2 sans dépendre de Colab.
+**Le chapitre 9 est un tutoriel pratique.** Il se place au milieu de la
+séance 5, juste avant la pause : une installation qui traîne déborde sur la
+pause, pas sur le cours. On y apprend à exécuter un notebook sur sa propre
+machine, avec VS Code et uv : le devoir 2 peut ensuite avancer dans cet
+environnement.
 
 Le chapitre 2 gagne par ailleurs une section 2.4 sur le stockage des données,
 absente du plan initial : elle porte une habitude professionnelle que le cours
