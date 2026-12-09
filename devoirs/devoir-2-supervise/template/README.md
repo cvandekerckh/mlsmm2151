@@ -25,7 +25,7 @@ de bouton « rendre ».**
 | `notebook.ipynb` | Le squelette à compléter. C'est votre rendu principal |
 | `REFLEXION.md` | **Obligatoire.** Sans lui, le devoir n'est pas corrigé |
 | `sujet.py` | Tire votre variante individuelle. Ne le modifiez pas |
-| `requirements.txt` | Les bibliothèques nécessaires |
+| `pyproject.toml`, `uv.lock` | Les bibliothèques nécessaires, pour travailler sur votre machine avec uv (`uv sync`). Inutiles dans Colab |
 | `.gitignore` | Empêche de commiter des données. Ne le modifiez pas |
 
 ## Les trois erreurs qui coûtent le plus de points

@@ -50,7 +50,7 @@ README.md          L'énoncé et la checklist de remise
 notebook.ipynb     Le squelette à compléter
 REFLEXION.md       Obligatoire. Votre démarche, vos choix, vos limites
 sujet.py           Devoirs 2 et 3 : tire votre variante individuelle de votre matricule
-pyproject.toml     Devoir 3 : les paquets, pour uv. Devoirs 1 et 2 : requirements.txt
+pyproject.toml     Devoirs 2 et 3 : les paquets, pour uv, avec uv.lock. Devoir 1 : requirements.txt
 .gitignore         Exclut les données. Ne le modifiez pas
 ```
 

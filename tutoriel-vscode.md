@@ -40,8 +40,8 @@ Voici ce que vous croiserez dans le dossier, et qui l'écrit :
 
 | | Ce que c'est | Qui l'écrit | Dans le dépôt ? |
 |---|---|---|---|
-| `pyproject.toml` | **Ce que le projet demande** : la version de Python et les paquets, chacun avec une version *minimale* | L'enseignant : c'est celui du cours, vous le téléchargez (étape 3) | Oui, vous pouvez le commit |
-| `uv.lock` | **Ce que uv installe** : la version *exacte* de chaque paquet, y compris ceux que personne n'a demandés | uv, à partir de `pyproject.toml` ; fourni avec lui | Oui, vous pouvez le commit |
+| `pyproject.toml` | **Ce que le projet demande** : la version de Python et les paquets, chacun avec une version *minimale* | L'enseignant, déjà dans votre dépôt | Oui |
+| `uv.lock` | **Ce que uv installe** : la version *exacte* de chaque paquet, y compris ceux que personne n'a demandés | uv, à partir de `pyproject.toml` ; déjà dans votre dépôt | Oui |
 | `.venv` | **Le résultat** : un Python et les paquets installés, rien d'autre | uv, automatiquement | Non, git l'ignore |
 | uv | **L'outil** qui fait tout cela | Vous l'installez une fois (étape 2) | Non, il est sur votre ordinateur |
 
@@ -67,14 +67,18 @@ supprimez le dossier et relancez `uv sync`, uv le refabrique à l'identique.
 
 Pour un nouveau projet, uv sait aussi écrire `pyproject.toml` lui-même, à
 partir de rien : vous lui nommez les paquets, il tient la liste et le
-`uv.lock`. Ce n'est pas l'objet de ce tutoriel, qui part de la liste du
-cours.
+`uv.lock`. Ce n'est pas l'objet de ce tutoriel, qui part de la liste fournie.
+
+Vous croiserez peut-être aussi un fichier `requirements.txt`, dans un ancien
+dépôt ou sur internet : c'est une ancienne manière, plus simple, de lister
+les paquets d'un projet. S'il s'en trouve un dans votre dépôt, il ne sert
+plus.
 
 Reste le **noyau** : le Python qui exécute les cellules d'un notebook. Vous
 direz à VS Code d'utiliser celui de `.venv` (étape 4).
 
 Les étapes 1 et 2 se font une fois par ordinateur, l'étape 3 une fois par
-dossier, les étapes 4 et 5 à chaque séance de travail.
+dossier, l'étape 4 à chaque séance de travail.
 
 ---
 
@@ -85,6 +89,15 @@ dossier, les étapes 4 et 5 à chaque séance de travail.
    s'il propose d'installer un module de langue française, refusez.
 2. Menu `View` > `Extensions` : cherchez et installez **Python**, puis
    **Jupyter**, toutes deux publiées par Microsoft.
+
+Pourquoi ? VS Code seul est un éditeur : il sait afficher un notebook, pas
+l'exécuter. Les extensions lui ajoutent ce savoir.
+**Python** lui apprend à trouver les Python de votre ordinateur, dont celui
+de `.venv` : c'est elle qui le proposera dans la liste des noyaux, à
+l'étape 4. **Jupyter** lui apprend à exécuter un notebook comme dans Colab :
+elle envoie chaque cellule au noyau et affiche le résultat en dessous.
+Sans la première, `.venv` n'apparaît pas ; sans la seconde, les cellules
+s'affichent mais aucune ne s'exécute.
 
 ## 2. Installer uv
 
@@ -114,14 +127,11 @@ pas uv. Dans un nouveau terminal, `uv --version` affiche un numéro de version.
    devoir 2**, celui que GitHub Desktop a cloné. À la question `Do you trust
    the authors of the files in this folder?`, répondez
    `Yes, I trust the authors`.
-2. Téléchargez les deux fichiers du cours, [`pyproject.toml`](https://github.com/cvandekerckh/mlsmm2151/blob/main/pyproject.toml)
-   et [`uv.lock`](https://github.com/cvandekerckh/mlsmm2151/blob/main/uv.lock) :
-   sur chaque page, bouton `Download raw file` (la flèche vers le bas, en
-   haut à droite du fichier).
-3. Glissez-les depuis vos téléchargements dans l'explorateur de VS Code, à
-   gauche, à la racine du dossier, à côté de `notebook.ipynb`. Leur nom doit
-   rester exactement `pyproject.toml` et `uv.lock`.
-4. `Terminal` > `New Terminal` : le terminal s'ouvre dans ce dossier. Lancez :
+2. Dans GitHub Desktop, `Fetch origin` puis `Pull origin` : vous récupérez
+   `pyproject.toml` et `uv.lock`, que l'enseignant a ajoutés à votre dépôt.
+   Ils apparaissent dans l'explorateur de VS Code, à gauche, à côté de
+   `notebook.ipynb`.
+3. `Terminal` > `New Terminal` : le terminal s'ouvre dans ce dossier. Lancez :
 
 ```bash
 uv sync
@@ -138,10 +148,6 @@ Comptez une ou deux minutes sur une bonne connexion. `.venv` apparaît dans
 l'explorateur, à gauche ; il n'entre pas dans votre dépôt, le `.gitignore`
 du devoir l'écarte déjà.
 
-Le `requirements.txt` de votre dépôt ne sert plus : `pyproject.toml` le
-remplace. Supprimez-le (clic droit dans l'explorateur, `Delete`), pour ne pas
-garder deux listes.
-
 ## 4. Ouvrir le notebook et choisir le noyau
 
 1. Dans l'explorateur de fichiers de VS Code, à gauche, cliquez sur
@@ -155,27 +161,14 @@ garder deux listes.
 La cellule de préparation télécharge les données, comme dans Colab, dans un
 dossier `.donnees_mlsmm2151` que git ignore.
 
-## 5. Enregistrer, commit, push
+## Remarques
 
-Le notebook que vous modifiez **est** celui de votre dépôt : plus rien à
-télécharger. Dans VS Code, `File` > `Save` ; puis dans GitHub Desktop,
-`Summary`, `Commit to main`, `Push origin`.
-
-Dans la liste `Changes` de GitHub Desktop :
-
-- `pyproject.toml`, `uv.lock`, et la suppression de `requirements.txt` :
-  cochez-les. Ils ne gênent ni Colab ni la correction, et permettent de
-  recréer votre environnement à l'identique sur un autre ordinateur, avec
-  `uv sync`.
-- `donnees.py` : **ne le cochez pas**. Le notebook l'a téléchargé pour charger
-  les données.
+Dans la liste `Changes` de GitHub Desktop, un fichier `donnees.py` apparaît :
+le notebook l'a téléchargé pour charger les données. **Ne le cochez pas.**
+`.venv` n'y apparaît pas, et `pyproject.toml` comme `uv.lock` n'y figurent
+que si vous les avez modifiés, ce qui ne devrait pas arriver.
 
 Avant de remettre : `Restart`, `Run All`, puis `File` > `Save`.
-
-**Passer de Colab à VS Code, et retour.** Les deux travaillent sur le même
-dépôt. Avant de changer d'outil, poussez ce que vous avez fait ; en arrivant
-dans l'autre, récupérez-le (`Pull origin` dans GitHub Desktop, ou une
-nouvelle ouverture depuis GitHub dans Colab).
 
 ---
 
@@ -213,7 +206,7 @@ pour que `Pull origin` continue de récupérer les nouveaux chapitres ; après u
 |---|---|---|
 | `uv` n'est pas reconnu, ou `command not found: uv` | Le terminal a été ouvert avant l'installation de uv | Quittez VS Code, toutes fenêtres fermées, et rouvrez-le |
 | Sur Windows, un message rouge cite `Activate.ps1` et `running scripts is disabled on this system` | VS Code essaie d'activer `.venv` dans le terminal, PowerShell bloque les scripts | Sans conséquence : uv trouve `.venv` sans l'activer. Continuez |
-| ``No `pyproject.toml` found`` | Le terminal n'est pas dans le dossier du dépôt, ou le fichier n'y est pas, ou il a été renommé au téléchargement (`pyproject (1).toml`, `pyproject.toml.txt`) | `File` > `Open Folder...` sur le dossier du dépôt ; vérifiez que `pyproject.toml` et `uv.lock` sont à la racine, avec ces noms exacts ; un nouveau terminal, puis `uv sync` |
+| ``No `pyproject.toml` found`` | Le terminal n'est pas dans le dossier du dépôt, ou vous n'avez pas fait `Pull origin` | `Pull origin` dans GitHub Desktop, puis `File` > `Open Folder...` sur le dossier du dépôt, un nouveau terminal, et `uv sync` |
 | Un avertissement jaune `VIRTUAL_ENV=... does not match the project environment path .venv` | Un autre environnement (conda, par exemple) est actif dans le terminal | Sans conséquence : uv l'ignore et installe dans `.venv`. Continuez |
 | `Python Environments...` ou `.venv` manque dans la liste des noyaux | L'extension Python manque, ou vous avez ouvert le fichier seul et non le dossier | Vérifiez l'étape 1, puis `File` > `Open Folder...`, puis quittez et rouvrez VS Code |
 | Un bandeau `Restricted Mode`, et les cellules ne s'exécutent pas | Vous n'avez pas répondu `Yes, I trust the authors` | Dans le bandeau : `Manage`, puis `Trust` |

@@ -1,0 +1,22 @@
+# Les paquets du devoir, pour travailler sur votre machine avec uv : `uv sync`
+# crée .venv et installe exactement les versions de uv.lock (voir
+# tutoriel-vscode.md). Ne modifiez pas ce fichier. Dans Colab, rien à faire.
+
+[project]
+name = "devoir-2"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "pandas>=2.0",
+    "numpy>=1.24",
+    "matplotlib>=3.7",
+    "scikit-learn>=1.4",
+    "xgboost>=2.0",
+    "optuna>=5.0",
+    "ipywidgets>=8.0",
+    "scipy>=1.11",
+    "ipykernel",
+]
+
+[tool.uv]
+package = false
