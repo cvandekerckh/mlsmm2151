@@ -24,7 +24,7 @@ Trois fichiers sont produits :
 
   airbnb_bruxelles_train.csv  Table de modélisation propre, 80 %.
   airbnb_bruxelles_test.csv   Table de modélisation propre, 20 %.
-                              Utilisées aux chapitres 4 à 11. Elles existent pour
+                              Utilisées aux chapitres 4 à 10. Elles existent pour
                               que la modélisation ne dépende pas de la qualité du
                               nettoyage fait par chaque étudiant au chapitre 3.
 
@@ -141,7 +141,7 @@ def _nb_equipements(serie: pd.Series) -> pd.Series:
 
 
 def construire_modelisation(brut: pd.DataFrame) -> pd.DataFrame:
-    """Table propre pour les chapitres 4 à 11.
+    """Table propre pour les chapitres 4 à 10.
 
     Le nettoyage appliqué ici est exactement celui que les étudiants
     reconstruisent eux-mêmes aux chapitres 3 et 7.

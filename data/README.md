@@ -84,8 +84,8 @@ location courte durée à Bruxelles. Deux questions reviennent sans cesse :
 | Nom | Lignes | Contenu | Utilisé aux chapitres |
 |---|---|---|---|
 | `airbnb_raw` | 6 721 | Données brutes, telles qu'Inside Airbnb les publie. Sales : prix en `$97.00`, dates en texte, booléens en `t`/`f`, valeurs manquantes, colonnes vides, valeurs aberrantes | 1 à 3 et 7 |
-| `airbnb_train` | 4 443 | Table de modélisation nettoyée, 80 % | 4 à 11 |
-| `airbnb_test` | 1 110 | Table de modélisation nettoyée, 20 % | 4 à 11 |
+| `airbnb_train` | 4 443 | Table de modélisation nettoyée, 80 % | 4 à 10 |
+| `airbnb_test` | 1 110 | Table de modélisation nettoyée, 20 % | 4 à 10 |
 
 Les tables de modélisation existent pour une raison précise : à partir du
 chapitre 4, on veut travailler la modélisation sans que le résultat dépende de

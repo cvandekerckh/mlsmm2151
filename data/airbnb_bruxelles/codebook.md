@@ -75,7 +75,7 @@ Ce fichier est volontairement sale. C'est la matière première des chapitres 3 
 
 ## `airbnb_train` et `airbnb_test` : les tables de modélisation
 
-4 443 et 1 110 lignes, 32 colonnes. **Chapitres 4 à 11.**
+4 443 et 1 110 lignes, 32 colonnes. **Chapitres 4 à 10.**
 
 Découpage 80 / 20 stratifié sur `y_superhost`, avec une graine fixe. Aucune
 annonce n'apparaît dans les deux fichiers.

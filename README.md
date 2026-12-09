@@ -112,8 +112,8 @@ ordinateur.
 | mar 01/12, 13h45 | **Lancement du devoir** : [D2 Modélisation supervisée](devoirs/devoir-2-supervise/) |
 | dim 13/12, 23h59 | **Remise du devoir** : [D1 Exploration et nettoyage](devoirs/devoir-1-preparation/) |
 | mar 15/12, 9h45 | **Séance 4** : [Ch6 Modèles supervisés](chapitres/ch06-modeles-supervises/) |
-| mar 15/12, 13h45 | **Séance 5** : [Ch7 Feature engineering et feature selection](chapitres/ch07-feature-engineering-selection/) · [Ch9 Travailler sur sa machine, avec VS Code et uv](chapitres/ch09-travailler-en-local/), juste avant la pause · [Ch8 Pipeline complet et hyperparamètres](chapitres/ch08-pipeline-hyperparametres/) |
-| ven 18/12, 9h45 | **Séance 6** : [Ch10 Clustering](chapitres/ch10-clustering/) · [Ch11 Réduction de dimension](chapitres/ch11-reduction-dimension/), et synthèse du cours |
+| mar 15/12, 13h45 | **Séance 5** : [Ch7 Feature engineering et feature selection](chapitres/ch07-feature-engineering-selection/) · interlude [Travailler sur sa machine, avec VS Code et uv](tutoriel-vscode.md), juste avant la pause · [Ch8 Pipeline complet et hyperparamètres](chapitres/ch08-pipeline-hyperparametres/) |
+| ven 18/12, 9h45 | **Séance 6** : [Ch9 Clustering](chapitres/ch09-clustering/) · [Ch10 Réduction de dimension](chapitres/ch10-reduction-dimension/), et synthèse du cours |
 | ven 18/12, 9h45 | **Lancement du devoir** : [D3 Apprentissage non supervisé](devoirs/devoir-3-non-supervise/) |
 | lun 04/01, 23h59 | **Remise du devoir** : [D2 Modélisation supervisée](devoirs/devoir-2-supervise/) |
 | dim 10/01, 23h59 | **Remise du devoir** : [D3 Apprentissage non supervisé](devoirs/devoir-3-non-supervise/) |
@@ -176,7 +176,7 @@ Les devoirs :
 |---|---|---|---|---|
 | [D1 Exploration et nettoyage](devoirs/devoir-1-preparation/) | Ch2 et Ch3 | 27/11 | **13/12** | 15 % |
 | [D2 Modélisation supervisée](devoirs/devoir-2-supervise/) | Ch4 à Ch8 | 01/12 | **04/01** | 25 % |
-| [D3 Apprentissage non supervisé](devoirs/devoir-3-non-supervise/) | Ch10 et Ch11 | 18/12 | **10/01** | 10 % |
+| [D3 Apprentissage non supervisé](devoirs/devoir-3-non-supervise/) | Ch9 et Ch10 | 18/12 | **10/01** | 10 % |
 
 Les devoirs ne sont pas évalués sur le seul fait que le code tourne. La qualité
 des choix méthodologiques, la clarté des explications, la reproductibilité et la

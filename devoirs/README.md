@@ -7,7 +7,7 @@ en session.
 |---|---|---|---|---|
 | [D1 Exploration et nettoyage](devoir-1-preparation/) | Chapitres 2 et 3 | 27/11 | **dimanche 13 décembre, 23h59** | 15 % |
 | [D2 Modélisation supervisée](devoir-2-supervise/) | Chapitres 4 à 8 | 01/12 | **lundi 4 janvier, 23h59** | 25 % |
-| [D3 Apprentissage non supervisé](devoir-3-non-supervise/) | Chapitres 10 et 11 | 18/12 | **dimanche 10 janvier, 23h59** | 10 % |
+| [D3 Apprentissage non supervisé](devoir-3-non-supervise/) | Chapitres 9 et 10 | 18/12 | **dimanche 10 janvier, 23h59** | 10 % |
 
 Les pondérations suivent l'ampleur : D2 couvre cinq chapitres, D3 en couvre deux.
 

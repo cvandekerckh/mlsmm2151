@@ -1,6 +1,6 @@
 # Tutoriel : exécuter un notebook dans VS Code, avec uv
 
-*MLSMM2151 Data Science · Chapitre 9 · Séance 5, mardi 15 décembre, après-midi · 30 minutes*
+*MLSMM2151 Data Science · Interlude · Séance 5, mardi 15 décembre, après-midi · 30 minutes*
 
 Jusqu'ici, Colab exécutait votre notebook. Ce tutoriel installe l'autre façon
 de faire : l'exécuter **sur votre ordinateur**, dans VS Code, sur le dépôt de
@@ -14,7 +14,7 @@ se termine pendant la pause. Si quelque chose bloque, voyez le
 
 ## Le principe
 
-![Le dossier du dépôt contient un dossier .venv, et le noyau relie le notebook à cet environnement](images/ch09-environnement.png)
+![Le dossier du dépôt contient un dossier .venv, et le noyau relie le notebook à cet environnement](images/vscode-environnement.png)
 
 Un **environnement virtuel** est un dossier, `.venv`, rangé dans le dossier de
 votre projet : il contient un Python et les paquets de ce projet, rien d'autre.

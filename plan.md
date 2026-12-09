@@ -265,15 +265,13 @@ La validation croisée (sections 4.7 à 4.9) est supposée acquise.
 
 ---
 
-### Chapitre 9 – Travailler sur sa machine, avec VS Code et uv *(séance 5, mar 15/12 après-midi)*
+### Interlude – Travailler sur sa machine, avec VS Code et uv *(séance 5, mar 15/12 après-midi)*
 
-Un tutoriel pratique, sans notebook : [`tutoriel-vscode.md`](tutoriel-vscode.md).
+Pas un chapitre : un tutoriel pratique, sans notebook ni matière d'examen, [`tutoriel-vscode.md`](tutoriel-vscode.md). On y apprend à :
 
-#### 9.1. Installer VS Code et uv
-
-#### 9.2. Créer l'environnement d'un projet et y installer les paquets
-
-#### 9.3. Exécuter un notebook, puis commit et push
+* Installer VS Code et uv
+* Créer l'environnement d'un projet et y installer les paquets
+* Exécuter un notebook, puis commit et push
 
 ---
 
@@ -281,17 +279,17 @@ Un tutoriel pratique, sans notebook : [`tutoriel-vscode.md`](tutoriel-vscode.md)
 
 ## Partie IV – Apprentissage non supervisé
 
-### Chapitre 10 – Clustering et segmentation *(séance 6, ven 18/12 matin)*
+### Chapitre 9 – Clustering et segmentation *(séance 6, ven 18/12 matin)*
 
-#### 10.1. Objectifs du clustering
+#### 9.1. Objectifs du clustering
 
-#### 10.2. K-Means
+#### 9.2. K-Means
 
-#### 10.3. Évaluation de la qualité des clusters
+#### 9.3. Évaluation de la qualité des clusters
 
-#### 10.4. DBSCAN
+#### 9.4. DBSCAN
 
-#### 10.5. Applications à la segmentation de clientèle
+#### 9.5. Applications à la segmentation de clientèle
 
 ---
 
@@ -299,17 +297,17 @@ Un tutoriel pratique, sans notebook : [`tutoriel-vscode.md`](tutoriel-vscode.md)
 
 ## Partie V – Représentation et réduction de dimension
 
-### Chapitre 11 – Réduction de dimension *(séance 6, ven 18/12 matin)*
+### Chapitre 10 – Réduction de dimension *(séance 6, ven 18/12 matin)*
 
-#### 11.1. Motivation et cas d’usage
+#### 10.1. Motivation et cas d’usage
 
-#### 11.2. Analyse en composantes principales (PCA)
+#### 10.2. Analyse en composantes principales (PCA)
 
-#### 11.3. Réduction de dimension dans un pipeline supervisé
+#### 10.3. Réduction de dimension dans un pipeline supervisé
 
-#### 11.4. Visualisation de données multidimensionnelles
+#### 10.4. Visualisation de données multidimensionnelles
 
-#### 11.5. Compression et simplification des données
+#### 10.5. Compression et simplification des données
 
 ---
 
@@ -348,7 +346,8 @@ complet, parce que c'est cet objet entier que l'on règle : la recherche
 d'hyperparamètres n'a aucun sens sans validation croisée (chapitre 4), et
 elle n'est honnête que si le prétraitement est réajusté à chaque bloc.
 
-**Le chapitre 9 est un tutoriel pratique.** Il se place au milieu de la
+**Le tutoriel VS Code est un interlude, pas un chapitre.** Il ne porte aucune
+matière d'examen et ne prend pas de numéro. Il se place au milieu de la
 séance 5, juste avant la pause : une installation qui traîne déborde sur la
 pause, pas sur le cours. On y apprend à exécuter un notebook sur sa propre
 machine, avec VS Code et uv : le devoir 2 peut ensuite avancer dans cet
