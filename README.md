@@ -113,8 +113,8 @@ ordinateur.
 | dim 13/12, 23h59 | **Remise du devoir** : [D1 Exploration et nettoyage](devoirs/devoir-1-preparation/) |
 | mar 15/12, 9h45 | **Séance 4** : [Ch6 Modèles supervisés](chapitres/ch06-modeles-supervises/) |
 | mar 15/12, 13h45 | **Séance 5** : [Ch7 Feature engineering et feature selection](chapitres/ch07-feature-engineering-selection/) · interlude facultatif [Travailler sur sa machine, avec VS Code et uv](tutoriel-vscode.md), juste avant la pause · [Ch8 Pipeline complet et hyperparamètres](chapitres/ch08-pipeline-hyperparametres/) |
-| ven 18/12, 9h45 | **Séance 6** : [Ch9 Clustering](chapitres/ch09-clustering/) · [Ch10 Réduction de dimension](chapitres/ch10-reduction-dimension/), et synthèse du cours |
-| ven 18/12, 9h45 | **Lancement du devoir** : [D3 Apprentissage non supervisé](devoirs/devoir-3-non-supervise/) |
+| ven 18/12, 9h45 | **Séance 6** : [Ch9 Clustering et segmentation](chapitres/ch09-clustering/) · [Ch10 Réduction de dimension](chapitres/ch10-reduction-dimension/) · synthèse du cours et préparation de l'examen (25 min, [slides](slides/)) |
+| ven 18/12, en fin de séance | **Lancement du devoir** : [D3 Apprentissage non supervisé](devoirs/devoir-3-non-supervise/), présentation de l'énoncé (10 min) |
 | lun 04/01, 23h59 | **Remise du devoir** : [D2 Modélisation supervisée](devoirs/devoir-2-supervise/) |
 | dim 10/01, 23h59 | **Remise du devoir** : [D3 Apprentissage non supervisé](devoirs/devoir-3-non-supervise/) |
 | *date à venir* | **Examen** : voir [`examen/`](examen/) |

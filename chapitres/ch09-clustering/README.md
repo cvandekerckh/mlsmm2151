@@ -1,23 +1,31 @@
 # Chapitre 9 : Clustering et segmentation
 
-**Séance 6**, vendredi 18 décembre, matin · **Durée estimée : 75 minutes**
+**Séance 6**, vendredi 18 décembre, matin · **Durée estimée : 65 minutes**, dont 20 de théorie sur slides et 45 de notebooks
 
 Trouver des groupes sans savoir ce qu'on cherche, et surtout : décider si le résultat sert à quelque chose.
 
-> ⚠️ Ce chapitre n'est pas encore rédigé. Les notebooks ci-dessous
-> existent mais sont vides ; leur contenu sera publié avant la séance 6.
+## Objectifs
+
+À la fin de ce chapitre, vous saurez :
+
+- expliquer en trois gestes comment K-Means forme des groupes, et pourquoi il faut mettre à l'échelle avant ;
+- choisir un nombre de groupes en croisant le coude, la silhouette et la contrainte du métier, et dire quand ils ne sont pas d'accord ;
+- dire ce que DBSCAN fait que K-Means ne fait pas (des formes quelconques, du bruit), et régler `eps` et `min_samples` ;
+- construire un tableau de profils, donner un nom à chaque segment, et le valider par une variable gardée de côté ;
+- juger une segmentation sans vérité connue : en interne, en externe, et par le métier.
 
 ## Notebooks
 
 | # | Notebook | Durée | Ouvrir |
 |---|---|---|---|
-| 1 | K-Means et qualité des clusters | 30 min | *bientôt disponible, le 18/12* |
-| 2 | DBSCAN | 20 min | *bientôt disponible, le 18/12* |
-| 3 | Application : segmentation de clientèle | 25 min | *bientôt disponible, le 18/12* |
+| 1 | K-Means et le choix du nombre de groupes | 25 min | *bientôt disponible, le 18/12* |
+| 2 | DBSCAN, et des segments qu'on peut nommer | 20 min | *bientôt disponible, le 18/12* |
+
+Chaque notebook contient un hack-time toutes les dix minutes environ, et ouvre chaque notion sur le schéma des slides.
 
 ## Prérequis
 
-Chapitres 3 et 7.
+Chapitres 4 (la malédiction de la dimension) et 7 (combler et mettre à l'échelle).
 
 ## Pont avec Data Analytics
 

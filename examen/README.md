@@ -79,8 +79,8 @@ reflète l'importance à l'examen, pas le temps passé en séance.
 | Ch7 Feature engineering et feature selection | ●● | Encodage, valeurs manquantes, mise à l'échelle et les modèles qui en dépendent, pourquoi le pipeline évite une fuite, création d'une variable et mesure de son gain, raisons de retirer une variable, les trois familles de méthodes de sélection (filtre, intégrée, enveloppe) |
 | Ch8 Pipeline et hyperparamètres | ●● | Pourquoi le prétraitement entre dans le pipeline, recherche sur grille ou aléatoire, pourquoi on règle en validation croisée, pourquoi le score qui a servi à choisir ne s'annonce pas. L'idée d'une recherche guidée (Optuna) est citée, son code est hors examen |
 | Interlude : travailler sur sa machine | | Hors examen : un tutoriel pratique et facultatif, pas un chapitre |
-| Ch9 Clustering | ●● | Choix du nombre de clusters, évaluation d'une segmentation, K-Means contre DBSCAN |
-| Ch10 Réduction de dimension | ●● | À quoi sert la PCA, comment interpréter des composantes |
+| Ch9 Clustering et segmentation | ●● | Pourquoi la mise à l'échelle d'abord, choix du nombre de groupes (coude, silhouette, métier) et leurs désaccords, K-Means contre DBSCAN (bruit, forme, réglages), les trois juges d'une segmentation (interne, externe, métier). Cités dans les slides seulement : classification hiérarchique, mélanges gaussiens |
+| Ch10 Réduction de dimension | ●● | À quoi sert la PCA (voir, simplifier, compresser), la variance expliquée et le choix du nombre de composantes, lire une composante par ses poids et la nommer, pourquoi la PCA entre dans le pipeline. Cités dans les slides seulement : les limites linéaires, t-SNE et UMAP |
 
 Les chapitres 4 et 5 pèsent à eux deux environ un tiers de l'examen. C'est
 délibéré, et c'est la raison pour laquelle ils occupent, ensemble, toute la

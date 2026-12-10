@@ -283,13 +283,33 @@ Pas un chapitre : un tutoriel pratique et facultatif, sans notebook ni matière 
 
 #### 9.1. Objectifs du clustering
 
+* La même table, sans la colonne réponse : des groupes d'annonces qui se ressemblent
+* Groupe, cluster, segment : trois mots pour la même chose ; colonne = axe, ligne = point
+
 #### 9.2. K-Means
+
+* Trois gestes répétés : placer k centres, affecter chaque point au plus proche, recentrer
+* La mise à l'échelle d'abord : sans elle, la colonne la plus étalée décide seule (renvoi au chapitre 7)
+* `n_init`, `random_state` : le résultat dépend du tirage de départ
 
 #### 9.3. Évaluation de la qualité des clusters
 
+* Le coude : l'inertie selon k, souvent flou
+* La silhouette : a, b, s = (b − a) / max(a, b), de −1 à 1
+* Trois juges rarement d'accord : coude, silhouette, métier ; on dit le désaccord et on tranche
+
 #### 9.4. DBSCAN
 
-#### 9.5. Applications à la segmentation de clientèle
+* Ce que K-Means ne sait pas faire : des formes quelconques, des points isolés
+* Un rayon `eps`, un minimum de voisins `min_samples` : cœur, bordure, bruit
+* K-Means contre DBSCAN ; en beaucoup de dimensions, la densité se dilue
+* Cités seulement : classification hiérarchique et dendrogramme, mélanges gaussiens
+
+#### 9.5. Application : des segments qu'on peut nommer et valider
+
+* Le tableau de profils, un nom parlant par segment
+* Trois juges d'une segmentation : interne (silhouette), externe (une variable gardée de côté), métier
+* Un segment qu'on ne sait pas nommer, on le dit
 
 ---
 
@@ -299,15 +319,32 @@ Pas un chapitre : un tutoriel pratique et facultatif, sans notebook ni matière 
 
 ### Chapitre 10 – Réduction de dimension *(séance 6, ven 18/12 matin)*
 
-#### 10.1. Motivation et cas d’usage
+#### 10.1. Motivation et cas d'usage
+
+* Des colonnes qui disent la même chose : quatre colonnes de taille, une information
+* Résumer sans perdre l'essentiel, pour voir, simplifier, compresser
 
 #### 10.2. Analyse en composantes principales (PCA)
 
-#### 10.3. Réduction de dimension dans un pipeline supervisé
+* Tourner les axes vers là où les points s'étalent ; combler et mettre à l'échelle d'abord
+* Une composante est une somme pondérée des colonnes : lire les poids, trouver le mot
+* Combien en garder : la variance expliquée et son cumul
+* Interpréter en langage métier, ou avouer qu'on ne sait pas ; le signe est arbitraire
 
-#### 10.4. Visualisation de données multidimensionnelles
+#### 10.3. Visualisation de données multidimensionnelles
+
+* Les segments du chapitre 9 projetés dans le plan des deux premières composantes
+* Re-segmenter après réduction : les segments changent-ils ?
+
+#### 10.4. Réduction de dimension dans un pipeline supervisé
+
+* La PCA est un `fit` : une étape du pipeline, `pca__n_components` dans la grille (renvoi au chapitre 8)
+* Mesurer avec et sans : ici, elle simplifie sans faire gagner
 
 #### 10.5. Compression et simplification des données
+
+* Garder n nombres par ligne au lieu de p, reconstruire approximativement (slides et défi)
+* Limites : linéaire, moins lisible qu'une colonne ; t-SNE et UMAP cités, pour voir seulement
 
 ---
 
@@ -353,6 +390,11 @@ pause, pas sur le cours. On y apprend à exécuter un notebook sur sa propre
 machine, avec VS Code et uv, en prenant le dépôt du devoir 2 pour exemple. Il
 est facultatif : le devoir 2 peut tout à fait continuer dans Colab, et la
 correction ne dépend pas de l'outil.
+
+**La séance 6 se termine par une synthèse du cours** (25 minutes, sur slides,
+sans notebook) : le parcours d'un projet en une image, trois grilles de
+lecture, et les trois questions test de `examen/README.md` traitées à deux,
+puis la présentation de l'énoncé du devoir 3.
 
 Le chapitre 2 gagne par ailleurs une section 2.4 sur le stockage des données,
 absente du plan initial : elle porte une habitude professionnelle que le cours
