@@ -19,7 +19,7 @@ Note sur 20, ramenée à 25 % de la note finale.
 | Découpage en entraînement et validation, correctement utilisé | 1 |
 | Baseline construite et son score commenté | 1 |
 | Métrique principale mesurée par validation croisée, avec moyenne et écart-type | 1 |
-| Pipeline unique : toute la préparation des variables est dans le pipeline | 1 |
+| Pipeline unique : tout ce qui apprend des données (imputation, mise à l'échelle, encodage, sélection) est dans le pipeline ; une règle fixe, comme remplacer la sentinelle de `pdays`, peut se faire avant | 1 |
 | La sentinelle de `pdays` et les manquants déguisés sont traités, et le choix est justifié | 1 |
 | Un essai sur les variables (construction ou retrait), mesuré par validation croisée | 1 |
 | Deux modèles réglés par recherche sur grille, en validation croisée | 1 |
@@ -51,7 +51,7 @@ fait 88,7 % ne peut pas dépasser 2 points sur cet axe.
 | | |
 |---|---|
 | 3 | S'exécute de bout en bout, pipeline propre, code lisible |
-| 2 | S'exécute, mais préparation partiellement faite hors du pipeline |
+| 2 | S'exécute, mais une étape qui apprend des données (imputation, mise à l'échelle, encodage) est faite hors du pipeline |
 | 1 | Une erreur mineure |
 | 0 | Ne s'exécute pas, ou dépend d'un fichier local |
 

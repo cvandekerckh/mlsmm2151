@@ -215,7 +215,7 @@ façon : même modèle, avec et sans lui, en validation croisée (chapitre 4).
 * Indispensable pour les modèles à distances (KNN, SVM), les réseaux de
   neurones et les modèles pénalisés (Ridge, Lasso, régression logistique)
 * Inutile pour les arbres et leurs ensembles, sans effet sur les prédictions
-  d'une régression linéaire simple
+  d'une régression linéaire ordinaire (sans pénalité)
 
 #### 7.4. Pipeline de prétraitement avec scikit-learn
 
@@ -246,8 +246,7 @@ La validation croisée (sections 4.7 à 4.9) est supposée acquise.
 
 #### 8.1. Le pipeline complet : prétraitement et modèle dans un seul objet
 
-* Le prétraitement du chapitre 7, suivi d'un modèle du chapitre 6
-* Évalué en validation croisée, il est réajusté à chaque bloc : aucune fuite
+* Le pipeline du chapitre 7 (section 7.4), repris tel quel, avec un modèle du chapitre 6
 
 #### 8.2. Paramètres et hyperparamètres
 
@@ -272,8 +271,6 @@ Pas un chapitre : un tutoriel pratique et facultatif, sans notebook ni matière 
 * Installer VS Code et uv
 * Installer l'environnement d'un projet avec `uv sync`, à partir du `pyproject.toml` et du `uv.lock` fournis
 * Exécuter un notebook, puis commit et push
-
----
 
 ---
 

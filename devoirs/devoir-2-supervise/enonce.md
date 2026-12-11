@@ -152,7 +152,7 @@ en décision est un **choix métier**, pas un 0,5 par défaut.
 
 - [ ] `Redémarrer et tout exécuter` : aucune erreur.
 - [ ] La métrique principale n'est pas l'accuracy, et elle est la même partout.
-- [ ] Toute la préparation des variables est dans le pipeline.
+- [ ] Tout ce qui apprend des données est dans le pipeline ; seules des règles fixes (comme remplacer la sentinelle de `pdays`) sont faites avant.
 - [ ] La comparaison des deux modèles tient dans un tableau.
 - [ ] Le seuil de décision est justifié par un calcul de coût.
 - [ ] `REFLEXION.md` répond aux quatre questions.

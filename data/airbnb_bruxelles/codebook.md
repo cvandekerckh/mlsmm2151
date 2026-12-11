@@ -117,8 +117,8 @@ Cette colonne est conservée **exprès**, et elle est piégée.
 
 Inside Airbnb la calcule en multipliant le prix par l'occupation estimée. Elle
 contient donc la cible `y_price`. Un modèle qui l'utilise pour prédire le prix
-aura d'excellents scores et sera parfaitement inutile : le jour où vous mettez
-une nouvelle annonce en ligne, son revenu annuel n'existe pas encore.
+aura d'excellents scores et sera parfaitement inutile : il lirait la réponse
+dans la question.
 
 Elle sert d'exemple de fuite de données au chapitre 4. Notez que l'argument est
 **définitionnel, pas statistique** : sa corrélation avec `y_price` n'est que de
