@@ -36,7 +36,7 @@ Enseignant : Corentin Vande Kerckhove · `corentin.vandekerckhove[at]uclouvain.b
 - [Prérequis](#-prérequis) : ce qu'il faut avant la première séance
 - [Les données](#-les-données) : le fil rouge, et pourquoi rien n'est stocké ici
 - [Évaluation](#-évaluation) : devoirs et examen
-- [Notes collectives](#-notes-collectives) : les pads de prise de notes, et votre dossier `students/`
+- [Notes collectives](#-notes-collectives) : votre dossier `students/`
 - [Utilisation des IA](#-utilisation-des-ia) : ce qui est permis, et à quelles conditions
 - [Licence](#-licence)
 
@@ -191,17 +191,9 @@ Le format de l'examen et la matière concernée sont dans
 
 ## 📝 Notes collectives
 
-Chaque séance a son pad de prise de notes partagée, sur
-[Framapad](https://framapad.org). Un étudiant est responsable du pad de la
-séance : il le crée, en communique le lien aux autres, puis le restructure après
-la séance et le publie dans [`students/`](students/) via une pull request,
-relue par un autre étudiant. Tout le monde peut compléter : liens évoqués,
-questions posées, commandes utiles, points restés obscurs.
-
-Les pads de cette année :
-
-- **Séance 1** (ven 13/11) : https://mensuel.framapad.org/p/3d1ffi6mcy-aomx?lang=fr
-- **Séance 2** (ven 27/11) : https://mensuel.framapad.org/p/9pdq9tko4a-aow9?lang=fr
+Vos notes de séance se partagent dans [`students/`](students/), via une pull
+request relue par un autre étudiant : liens évoqués, questions posées,
+commandes utiles, points restés obscurs.
 
 Le dossier `students/` est le seul que vous pouvez modifier dans ce dépôt, et
 vous l'organisez comme vous voulez : notes, exercices, scripts à partager. Le

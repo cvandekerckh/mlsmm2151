@@ -60,28 +60,11 @@ ce dépôt est public et indexé par les moteurs de recherche.
 
 ## Les notes collectives
 
-Chaque séance a un **pad de prise de notes partagée** sur
-[Framapad](https://framapad.org). Tout le monde peut écrire dedans, en même
-temps, sans compte ni installation.
-
-**Un étudiant est responsable du pad** de chaque séance. On tourne d'une séance
-à l'autre. Ce n'est pas une corvée administrative, c'est le meilleur moyen de
-rester attentif pendant trois heures. Le responsable fait quatre choses :
-
-1. **Il crée le pad** sur [framapad.org](https://framapad.org) au début de la
-   séance, en choisissant la durée de conservation la plus longue proposée, et y
-   colle la structure donnée plus bas.
-2. **Il en communique le lien** à toute la classe, dès l'ouverture de la séance.
-3. **Il le restructure après la séance** : regrouper ce qui a été noté en vrac,
-   supprimer les doublons, corriger les liens, compléter ce qui est resté
-   inachevé.
-4. **Il le publie** dans `students/notes/seance-N.md`, par une pull request
-   relue par un autre étudiant.
-
-**Tout le monde complète.** Un lien mentionné à l'oral, une commande utile, une
-question posée par quelqu'un d'autre, un point resté obscur : notez-le. Ce qui
-n'est pas noté est perdu à la fin de la séance. Les pads finissent par expirer ;
-la version publiée dans `students/`, elle, reste.
+Les notes d'une séance se publient dans `students/notes/seance-N.md`, par une
+pull request relue par un autre étudiant. Chacun peut compléter un fichier
+existant : un lien mentionné à l'oral, une commande utile, une question posée
+par quelqu'un d'autre, un point resté obscur. Ce qui n'est pas noté est perdu
+à la fin de la séance.
 
 ### Ce qui est utile à noter
 
@@ -99,7 +82,7 @@ la version publiée dans `students/`, elle, reste.
 Ce qui n'a pas besoin d'y être : le contenu des notebooks. Il est déjà dans le
 dépôt.
 
-### Format d'un pad
+### Format d'un fichier de notes
 
 Une structure minimale, pour que ça reste lisible à quinze mains :
 
