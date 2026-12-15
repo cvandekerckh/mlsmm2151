@@ -9,40 +9,29 @@
 
 ## Le format
 
-Un examen écrit, en session, sans ordinateur. Deux parties.
+Un examen écrit, en session, sans ordinateur, **entièrement sous forme de
+QCM** (questions à choix multiples). Durée : 2 heures.
 
-| Partie | Poids | Durée indicative |
-|---|---|---|
-| **QCM** | 40 % | 45 minutes |
-| **Questions ouvertes** | 60 % | 1 h 15 |
+Les questions portent sur la compréhension, pas sur la mémoire : on ne vous
+demandera jamais la signature d'une fonction scikit-learn, ni d'écrire du code.
 
-### Le QCM
+Deux sortes de questions :
 
-Une trentaine de questions à choix multiples, qui vérifient que vous maîtrisez
-individuellement les concepts du cours. Elles portent sur la compréhension, pas
-sur la mémoire : on ne vous demandera jamais la signature d'une fonction
-scikit-learn.
+- **Des questions de concept**, qui vérifient que vous maîtrisez les notions
+  du cours : reconnaître une fuite de données dans un énoncé, savoir quelle
+  métrique convient à un problème donné, dire ce qui distingue validation
+  croisée et hold-out, identifier du surapprentissage à partir de deux scores.
+- **Des questions sur un cas concret**, décrit en quelques lignes : un
+  contexte métier, des données, une démarche déjà réalisée par quelqu'un
+  d'autre, et ses résultats. Plusieurs questions portent sur le même cas : ce
+  qui ne va pas dans la méthode, le choix qu'il aurait fallu faire, ce que
+  disent vraiment les résultats, y compris quand ils sont trompeurs, et les
+  limites de l'analyse. On peut aussi vous montrer un court extrait de code et
+  vous demander ce qui cloche dedans.
 
-Exemples de ce qui est vérifié : reconnaître une fuite de données dans un
-énoncé, savoir quelle métrique convient à un problème donné, dire ce qui
-distingue validation croisée et hold-out, identifier du surapprentissage à
-partir de deux scores.
-
-### Les questions ouvertes
-
-Deux ou trois questions, à partir d'un **cas concret** décrit en quelques
-paragraphes : un contexte métier, des données, une démarche déjà réalisée par
-quelqu'un d'autre, et des résultats.
-
-On vous demandera typiquement de :
-
-- critiquer la méthodologie décrite et dire ce qui ne va pas ;
-- justifier un choix que vous feriez différemment ;
-- interpréter des résultats fournis, y compris quand ils sont trompeurs ;
-- identifier les limites et les biais d'une analyse.
-
-**On ne vous demandera pas d'écrire du code.** On pourra en revanche vous
-demander de lire un extrait de code et de dire ce qui cloche dedans.
+Les propositions fausses d'un QCM ne sont pas choisies au hasard : ce sont les
+erreurs de raisonnement les plus fréquentes. Les reconnaître fait partie de ce
+qui est évalué.
 
 ---
 
@@ -58,8 +47,8 @@ Concrètement :
 - la capacité à interpréter des résultats de manière critique ;
 - la capacité à identifier les limites et les biais d'une analyse.
 
-Une réponse qui affirme sans justifier ne vaut presque rien. Une réponse qui
-raisonne juste à partir d'une prémisse discutable, et qui le dit, vaut beaucoup.
+Le QCM ne demande pas de rédiger, mais il demande le même raisonnement : pour
+choisir la bonne proposition, il faut savoir pourquoi les autres sont fausses.
 
 ---
 
@@ -107,7 +96,10 @@ cours et à la préparation de l'examen. Venez-y avec vos questions.
 
 ## Trois questions pour vous tester
 
-Si vous savez répondre à celles-ci, en argumentant, vous êtes en bonne voie.
+À l'examen, elles prendraient la forme d'un QCM. Entraînez-vous pourtant à y
+répondre par écrit, en argumentant : si vous savez justifier votre réponse,
+vous reconnaîtrez la bonne proposition, et vous saurez pourquoi les autres sont
+fausses.
 
 1. Un modèle de détection de fraude obtient 99,8 % d'accuracy sur un jeu de
    données où 0,2 % des transactions sont frauduleuses. Que pensez-vous de ce
@@ -121,3 +113,17 @@ Si vous savez répondre à celles-ci, en argumentant, vous êtes en bonne voie.
    clusters, et de 0,48 avec quatre. Le marketing demande quatre segments.
    Laquelle des deux solutions recommandez-vous, et comment défendez-vous votre
    choix ?
+
+Voici la première sous forme de QCM, telle qu'elle pourrait tomber.
+
+> Un modèle de détection de fraude obtient 99,8 % d'accuracy sur un jeu où
+> 0,2 % des transactions sont frauduleuses. Quelle conclusion est correcte ?
+>
+> - A. Le modèle est excellent : il se trompe sur moins d'une transaction sur cinq cents.
+> - B. On ne peut rien conclure : un modèle qui répond toujours « pas de fraude » obtient le même score.
+> - C. Le modèle surapprend : une accuracy aussi haute est forcément suspecte.
+> - D. Il faut calculer le R² pour savoir si le modèle est bon.
+
+La bonne réponse est B. A oublie la baseline, C confond un score élevé avec du
+surapprentissage, et D prend une métrique de régression pour un problème de
+classification.

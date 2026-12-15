@@ -163,7 +163,7 @@ prédire le prix d'une annonce (régression) et repérer les profils Superhost
 | Part | Quoi |
 |---|---|
 | **50 %** | Trois devoirs de programmation, rendus dans un dépôt GitHub privé |
-| **50 %** | Examen en session : QCM et questions ouvertes |
+| **50 %** | Examen en session, entièrement sous forme de QCM |
 
 > **Pas de seconde session.** Le cours est en évaluation continue : la moitié
 > de la note vient des devoirs remis pendant le quadrimestre. Il n'y a donc
