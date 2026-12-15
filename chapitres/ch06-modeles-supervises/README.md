@@ -18,10 +18,10 @@ Les modèles les plus utilisés en data science, du plus simple au plus souple. 
 
 | # | Notebook | Durée | Ouvrir |
 |---|---|---|---|
-| 1 | Modèles linéaires : régression linéaire, régularisation, régression logistique | 25 min | *bientôt disponible, le 15/12* |
-| 2 | Modèles à distances : KNN et SVM | 20 min | *bientôt disponible, le 15/12* |
-| 3 | Arbres et ensembles : arbre de décision, Random Forest, XGBoost | 30 min | *bientôt disponible, le 15/12* |
-| 4 | Réseaux de neurones, et quel modèle choisir | 15 min | *bientôt disponible, le 15/12* |
+| 1 | Modèles linéaires : régression linéaire, régularisation, régression logistique | 25 min | [Colab](https://colab.research.google.com/github/cvandekerckh/mlsmm2151/blob/main/chapitres/ch06-modeles-supervises/01-modeles-lineaires.ipynb) |
+| 2 | Modèles à distances : KNN et SVM | 20 min | [Colab](https://colab.research.google.com/github/cvandekerckh/mlsmm2151/blob/main/chapitres/ch06-modeles-supervises/02-voisins-et-marges.ipynb) |
+| 3 | Arbres et ensembles : arbre de décision, Random Forest, XGBoost | 30 min | [Colab](https://colab.research.google.com/github/cvandekerckh/mlsmm2151/blob/main/chapitres/ch06-modeles-supervises/03-arbres-et-ensembles.ipynb) |
+| 4 | Réseaux de neurones, et quel modèle choisir | 15 min | [Colab](https://colab.research.google.com/github/cvandekerckh/mlsmm2151/blob/main/chapitres/ch06-modeles-supervises/04-reseaux-de-neurones-et-choix.ipynb) |
 
 Chaque notebook contient un hack-time toutes les dix minutes environ, et ouvre chaque modèle sur le schéma des slides.
 

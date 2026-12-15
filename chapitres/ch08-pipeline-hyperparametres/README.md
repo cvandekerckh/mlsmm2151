@@ -18,7 +18,7 @@ Régler le pipeline du chapitre 7, prétraitement et modèle ensemble, sans se t
 
 | # | Notebook | Durée | Ouvrir |
 |---|---|---|---|
-| 1 | Recherche d'hyperparamètres à travers le pipeline | 35 min | *bientôt disponible, le 15/12* |
+| 1 | Recherche d'hyperparamètres à travers le pipeline | 35 min | [Colab](https://colab.research.google.com/github/cvandekerckh/mlsmm2151/blob/main/chapitres/ch08-pipeline-hyperparametres/01-recherche-d-hyperparametres.ipynb) |
 
 Le notebook contient un hack-time toutes les dix minutes environ, et ouvre chaque notion sur le schéma des slides.
 

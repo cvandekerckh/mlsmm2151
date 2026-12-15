@@ -18,8 +18,8 @@ Transformer, créer et choisir les variables. Au chapitre 6, tous les modèles b
 
 | # | Notebook | Durée | Ouvrir |
 |---|---|---|---|
-| 1 | Feature engineering : encoder, combler, mettre à l'échelle, créer | 30 min | *bientôt disponible, le 15/12* |
-| 2 | Feature selection : choisir ses variables, trois familles de méthodes | 20 min | *bientôt disponible, le 15/12* |
+| 1 | Feature engineering : encoder, combler, mettre à l'échelle, créer | 30 min | [Colab](https://colab.research.google.com/github/cvandekerckh/mlsmm2151/blob/main/chapitres/ch07-feature-engineering-selection/01-feature-engineering.ipynb) |
+| 2 | Feature selection : choisir ses variables, trois familles de méthodes | 20 min | [Colab](https://colab.research.google.com/github/cvandekerckh/mlsmm2151/blob/main/chapitres/ch07-feature-engineering-selection/02-feature-selection.ipynb) |
 
 Chaque notebook contient un hack-time toutes les dix minutes environ, et ouvre chaque notion sur le schéma des slides.
 
