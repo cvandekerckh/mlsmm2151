@@ -18,8 +18,8 @@ Trouver des groupes sans savoir ce qu'on cherche, et surtout : décider si le r�
 
 | # | Notebook | Durée | Ouvrir |
 |---|---|---|---|
-| 1 | K-Means et le choix du nombre de groupes | 25 min | *bientôt disponible, le 18/12* |
-| 2 | DBSCAN, et des segments qu'on peut nommer | 20 min | *bientôt disponible, le 18/12* |
+| 1 | K-Means et le choix du nombre de groupes | 25 min | [Colab](https://colab.research.google.com/github/cvandekerckh/mlsmm2151/blob/main/chapitres/ch09-clustering/01-kmeans-et-choix-du-nombre-de-groupes.ipynb) |
+| 2 | DBSCAN, et des segments qu'on peut nommer | 20 min | [Colab](https://colab.research.google.com/github/cvandekerckh/mlsmm2151/blob/main/chapitres/ch09-clustering/02-dbscan-et-segments-nommes.ipynb) |
 
 Chaque notebook contient un hack-time toutes les dix minutes environ, et ouvre chaque notion sur le schéma des slides.
 

@@ -18,8 +18,8 @@ Résumer beaucoup de colonnes en peu, pour voir, simplifier un modèle, ou compr
 
 | # | Notebook | Durée | Ouvrir |
 |---|---|---|---|
-| 1 | L'analyse en composantes principales | 20 min | *bientôt disponible, le 18/12* |
-| 2 | Voir, simplifier, compresser | 15 min | *bientôt disponible, le 18/12* |
+| 1 | L'analyse en composantes principales | 20 min | [Colab](https://colab.research.google.com/github/cvandekerckh/mlsmm2151/blob/main/chapitres/ch10-reduction-dimension/01-pca.ipynb) |
+| 2 | Voir, simplifier, compresser | 15 min | [Colab](https://colab.research.google.com/github/cvandekerckh/mlsmm2151/blob/main/chapitres/ch10-reduction-dimension/02-visualiser-et-simplifier.ipynb) |
 
 Chaque notebook contient un hack-time toutes les dix minutes environ, et ouvre chaque notion sur le schéma des slides.
 

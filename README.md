@@ -187,6 +187,10 @@ correction et les garde-fous sur l'usage de l'IA sont dans
 Le format de l'examen et la matière concernée sont dans
 [`examen/README.md`](examen/README.md).
 
+Pour vous entraîner à l'examen, un agent conversationnel vous pose des QCM du
+même format, puis vous corrige : [l'agent d'entraînement sur
+Piccolo](https://piccolo.uclouvain.be/?agent=377).
+
 ---
 
 ## 📝 Notes collectives
