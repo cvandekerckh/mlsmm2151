@@ -85,6 +85,10 @@ refaire ceux dont vous n'êtes pas sûr. Relire vos `REFLEXION.md` : vous y avez
 « À retenir » de chaque notebook, et vérifier que vous sauriez expliquer chaque
 point à quelqu'un d'autre.
 
+**S'entraîner sur des QCM.** Un agent conversationnel vous pose des QCM du même
+format que l'examen, puis vous corrige : [l'agent d'entraînement sur
+Piccolo](https://piccolo.uclouvain.be/?agent=377).
+
 **Ce qui ne marche pas.** Apprendre par cœur des définitions. Mémoriser des
 formules de métriques sans savoir laquelle choisir quand. Réviser le code
 scikit-learn.
